@@ -1,188 +1,72 @@
 ---
-title: "How to Protect Your Business Website from Hackers: A Beginner's Cybersecurity Checklist"
+title: "Hacked Website First Aid: What to Do in the First 24 Hours After a Breach"
 slug: protect-business-website-hackers
-excerpt: "Nigerian small businesses are increasingly targeted by hackers. Here is a simple, non-technical cybersecurity checklist to protect your website and customer data."
+excerpt: "Your website has been hacked. Do not panic, and do not just change the password and hope. Here is the first-aid plan for the first 24 hours — contain it, clean it, restore it, tell your customers, and stop it happening again."
 publishDate: "2026-07-28"
-updatedDate: "2026-07-28"
+updatedDate: "2026-11-28"
 author: "Igono Joel"
 category: "Web Development"
 tags:
+  - Hacked Website Recovery
+  - Website Hack First Aid
   - Website Security Nigeria
-  - Protect Website from Hackers
   - Cybersecurity for Small Business
-  - Website Security Checklist
-  - Nigerian Business Security
-  - Hacker Prevention
-  - Website Safety Tips
-readingTime: "7 min read"
+  - Website Recovery Checklist
+readingTime: "9 min read"
 coverImage: "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1200&q=80"
-metaTitle: "How to Protect Your Business Website from Hackers: Beginner's Cybersecurity Checklist | Joetech"
-metaDescription: "A non-technical cybersecurity checklist to protect your Nigerian business website from hackers. Secure your site, customer data, and reputation."
+metaTitle: "Hacked Website First Aid: Recover in the First 24 Hours | Joetech"
+metaDescription: "Your business website was hacked — what now? A first-aid plan for the first 24 hours: contain the breach, clean it, restore from backup and protect your customers."
 canonicalUrl: "https://joetech360.ng/blog/protect-business-website-hackers"
-keywords: "website security Nigeria, protect website from hackers, cybersecurity for small business Nigeria, website security checklist, Nigerian business security, hacker prevention, website safety"
+keywords: "hacked website recovery, website hack first aid, recover hacked website Nigeria, website security breach, small business website hacked"
 featured: false
 ---
 
-If you think your business is too small to be hacked, think again. In 2026, small and medium businesses are the primary targets of cyber attacks in Nigeria — not because they have valuable data, but because they are easy targets.
+It was a Tuesday morning when Blessing, who runs a catering business in Lekki, opened her website and found it selling cheap designer handbags. Her homepage was gone. In its place was a page of handbag photos and a checkout button that led nowhere she recognised. Her first thought was that she had been targeted by some master criminal. Her second thought was worse: her customers were seeing this too, and some of them had already messaged her on WhatsApp asking what had happened.
 
-Hackers use automated bots that scan thousands of websites per day looking for vulnerabilities. They do not care if you are a small boutique in Yaba or a restaurant in Surulere. If your site has a weakness, they will exploit it — to steal customer data, inject malware, redirect your traffic, or hold your site for ransom.
+Blessing's site had not been singled out. An automated bot had found an old plugin with a known weakness, walked in through it, and replaced her homepage. That is how most small business hacks happen — not a person in a dark room choosing you, but a machine trying thousands of doors until one opens. What matters now is not how they got in. It is what you do in the next 24 hours, in the right order, because the order is what decides whether you are back in a day or still broken in a month.
 
-The good news is that most attacks are preventable with basic security practices. You do not need to be a cybersecurity expert to protect your business. This guide covers the essential steps every Nigerian business owner should take.
+## Hour zero: do not panic, do not poke
 
-## Why Small Business Websites Are Targeted
+The first instinct is to start clicking — change the password, delete the strange page, reinstall something. Resist it. Every change you make before you understand the breach can destroy the evidence of how they got in, and can also break the site further.
 
-Contrary to popular belief, most hackers are not after your specific business. They are after easy opportunities. Small business websites are targeted because:
+Do three things first, and do them calmly. Take screenshots of everything strange: the defaced page, any odd messages, any unfamiliar admin users or files you notice. Screenshots are your record, and they are also what your host or developer will ask for. Then tell your web host. Send a support ticket or call them and say, in plain words, "my website appears to have been hacked; the homepage has been replaced". Hosts deal with this every day, and the good ones have a security team that can scan the site, tell you what changed, and sometimes clean it for you. Then warn your customers, briefly, on the channel they actually read — usually WhatsApp status or Instagram. One honest sentence is enough: "Our website was tampered with today; please do not enter card details on it until we say it is safe, and reach us on WhatsApp on this number." Blessing posted exactly that, and the messages from worried customers stopped within the hour, because people forgive a problem they are told about and punish a problem they discover alone.
 
-- **They are easier to breach** — Small businesses rarely have dedicated security teams or advanced security tools
-- **They can be used as a launchpad** — Hackers compromise your site to send spam, host phishing pages, or attack larger targets
-- **Customer data has value** — Names, phone numbers, email addresses, and payment information can be sold on the dark web
-- **Ransom is sometimes paid** — Small businesses are more likely to pay a small ransom to get their site back than to have the expertise to recover it themselves
-- **SEO spam is profitable** — Hackers inject links to shady sites into your pages, using your domain authority to boost their own SEO
+What you must not do in the first hour: pay anyone who contacts you claiming they can fix it for a fee, especially if they contacted you first. That is a second scam riding on the first. And do not announce that customer data was stolen unless you actually know that. You do not know yet. Say what you know, nothing more.
 
-## The 10-Step Website Security Checklist
+## Contain it: stop the bleeding before you treat the wound
 
-### 1. Use HTTPS (SSL Certificate)
+Containment means making sure the damage cannot grow while you work. If your host offers it, ask them to put the site into maintenance mode or take it offline temporarily. A site that is down for a day is embarrassing. A site that is live and redirecting your customers to a scam page, or quietly collecting their card details, is a disaster. If you take payments online, contact your payment provider the same day and tell them what happened. They can watch for fraudulent transactions and advise you on what to check.
 
-HTTPS encrypts data between your website and your visitors. Without it, anyone on the same network (including the person sitting next to you at a coffee shop) can intercept passwords, payment details, and personal information.
+Next, change the passwords — but change them in the right order and from a clean device. Start with your hosting account, then your website admin account, then your email account linked to the site, then any connected accounts like your domain registrar. Use a device you trust, not a shared computer, and use a different password for each one. If any of these accounts offer two-factor authentication — a code sent to your phone as well as a password — turn it on now, while you are thinking about it. The hackers almost certainly have at least one of your old passwords. Changing only the website password and leaving the email password untouched is like changing the front door lock and leaving the back door open.
 
-**What to do:** Install an SSL certificate on your website. Most hosting providers include free SSL certificates (Let's Encrypt). If your site still shows "Not Secure" in the browser address bar, contact your hosting provider or developer immediately. At Joetech, we include SSL setup with every website we build.
+Also check for new admin users. Hackers routinely create a hidden admin account with a plausible name so they can return after you change your own password. In your website's user list, look for any account you do not recognise, and remove it. Blessing found one: an "editor" account called "support_admin" that nobody in her business had ever created. Removing it was a two-minute job that mattered more than most of the rest of the cleanup.
 
-**How to check:** Look at your browser's address bar. If you see a padlock icon, you are protected. If you see "Not Secure," your site needs an SSL certificate.
+## Find the door: how did they get in?
 
-### 2. Keep Everything Updated
+You cannot prevent a repeat until you know the entry point, and the usual suspects are a short list. An outdated plugin or theme with a known weakness is the most common — Blessing's was a contact-form plugin she had not updated in eleven months. A weak or reused password is second: "blessing123" on the admin account and the same password on her email. A compromised computer is third: malware on a staff laptop can steal saved passwords. And sometimes the door is a former developer or staff member whose access was never removed.
 
-Outdated software is the number one entry point for hackers. When security vulnerabilities are discovered, software providers release updates to fix them. If you do not apply those updates, hackers can exploit the known vulnerabilities.
+Your host's security scan will usually name the infected files and the likely entry point. Read that report, even if the technical words are unfamiliar. You are looking for one sentence: "the breach came through X". That sentence decides the fix. If it was a plugin, the plugin gets removed or replaced, not just updated. If it was a password, every password gets changed and two-factor goes on. If it was an old staff account, the access list gets cleaned properly this time.
 
-**What to update:**
-- Your CMS (WordPress, etc.)
-- All plugins and extensions
-- Your theme
-- Server software (PHP, MySQL, etc.)
-- Any third-party scripts or integrations
+If your host cannot tell you how they got in, say so plainly to whoever helps you next, and treat the whole site as untrusted until a proper scan says otherwise. Guessing is how businesses get hacked twice in the same month.
 
-**What to do:** Enable automatic updates where possible. For WordPress, regularly check your plugins and themes for updates. Remove any plugins or themes you are not actively using — unused software still poses a security risk.
+## Clean it: remove the infection, do not just paint over it
 
-### 3. Use Strong Passwords and Two-Factor Authentication
+Cleaning a hacked site is not deleting the strange page. Hackers hide code in places you will not think to look — inside image files, in the database, in files that look legitimate. Deleting the visible damage and leaving the hidden code is the most common reason a site gets defaced again a week later, and each time it happens, Google trusts the site a little less.
 
-Weak passwords are still one of the most common ways hackers gain access to websites. "Admin123" or "password" are still alarmingly common.
+There are two reliable ways to clean. The first, and usually the best for a small business, is to restore from a backup made before the hack. If your host keeps automatic backups, ask them to restore the most recent clean one, and ask them to confirm the date it was taken. Then update everything immediately — the website software, every plugin, every theme — before the site goes live again, so the same door is not open when the site returns. The second way is a professional cleanup: a security plugin scan, or a developer who removes infected files by hand and checks the database. This costs money — typically ₦50,000 to ₦200,000 for a small business site, depending on the damage — and it is worth paying, because a half-cleaned site is not a cleaned site.
 
-**What to do:**
-- Use unique, complex passwords for every account (CMS, hosting, email, domain registrar)
-- A strong password is at least 12 characters with a mix of uppercase, lowercase, numbers, and symbols
-- Use a password manager (like Bitwarden or 1Password) to generate and store strong passwords
-- Enable Two-Factor Authentication on your CMS, hosting account, email, and domain registrar
-- Change default usernames (do not use "admin" as your login name)
+Whatever route you take, do not restore a backup and then leave the same old plugin in place. That is rebuilding the house with the same broken lock.
 
-### 4. Limit Login Attempts
+## Restore and check: prove it is clean before you announce it
 
-Hackers use automated bots that try thousands of username/password combinations per minute. Without login attempt limits, they can eventually guess your password.
+Before the site goes back live, run through a short checklist. Scan it again with your host's tool or a security plugin, and confirm zero infections. Visit the homepage, three inner pages, and the checkout or contact page yourself, on your phone and on a computer. Search Google for your business name and check that the results show your real pages, not the hacker's pages. Check Google Search Console for security warnings — Google flags hacked sites, and the warning stays until you request a review after cleaning. Submit that review request; it is a simple form, and it is what gets the "this site may be hacked" warning removed from search results.
 
-**What to do:** Install a plugin or configure your CMS to limit login attempts. After 3-5 failed attempts, block the IP address for 15-30 minutes. This makes brute force attacks impractical.
+Then, and only then, tell your customers the site is back. Blessing posted a short message: the site was restored from a backup, the weakness was fixed, and no customer payment details were stored on her site in the first place. That last sentence was one she could say honestly because she checked — her site took orders through WhatsApp and her payment provider handled cards, so no card numbers ever touched her server. If your site does store customer data, be honest about what you know and what you do not know yet. Customers can live with uncertainty. They cannot live with being misled.
 
-### 5. Regular Backups
+## After the first day: stop it happening again
 
-If your site is hacked, backups are your safety net. Without them, you may have to rebuild your entire website from scratch.
+The first 24 hours are first aid. The week after is prevention, and it is mostly unglamorous routine. Turn on automatic updates for your website software and plugins, or set a weekly reminder to update them by hand — Blessing does hers every Friday morning, ten minutes, without fail. Keep backups that run automatically, stored somewhere other than the site itself, and test once that you can actually restore from one. Remove plugins and themes you do not use; every unused plugin is a door you forgot you had. Give staff only the access they need — a person who writes blog posts does not need the power to install plugins. And keep a written list of who has access to what, so that when someone leaves, their access leaves with them.
 
-**What to do:**
-- Schedule automatic daily or weekly backups
-- Store backups in a separate location from your website (cloud storage, external drive)
-- Test your backups regularly by restoring them on a test environment
-- Keep at least 30 days of backups
+None of this requires technical skill. It requires a routine, the way locking a shop at night requires a routine. The businesses that get hacked twice are rarely the ones that were attacked cleverly. They are the ones that cleaned up and changed nothing.
 
-Most hosting providers offer backup services. Additionally, you can use backup plugins or services that automatically back up your site to Google Drive, Dropbox, or Amazon S3.
-
-### 6. Use a Web Application Firewall (WAF)
-
-A WAF filters traffic to your website and blocks malicious requests before they reach your server. It is like a security guard at the entrance of your website.
-
-**What to do:** Cloudflare offers a free WAF that is easy to set up. Premium WAFs (like Sucuri) offer additional features like malware scanning and removal. If your developer has not set up a WAF, request one.
-
-### 7. Scan for Malware Regularly
-
-Malware can be injected into your website without any visible signs. Hackers may hide malicious code in your files that sends spam, steals data, or redirects visitors to harmful sites.
-
-**What to do:** Use a security plugin or service that scans your website for malware regularly. Free options include Wordfence (WordPress) or Sucuri SiteCheck. Run a scan at least once per week.
-
-### 8. Secure Your Admin Area
-
-Your website's admin area is the most sensitive part of your site. It should be protected with additional layers of security.
-
-**What to do:**
-- Use a unique URL for your login page (not the default /wp-admin or /admin)
-- Require Two-Factor Authentication for all admin users
-- Restrict admin access to specific IP addresses if possible
-- Log out inactive admin sessions automatically
-- Remove unused admin accounts
-
-### 9. Be Careful with Third-Party Integrations
-
-Every third-party script, plugin, or service you add to your website is a potential security risk. If a third-party service is compromised, your website can be compromised too.
-
-**What to do:**
-- Only install plugins and themes from reputable sources (official marketplaces, well-known developers)
-- Research the security history of any plugin before installing it
-- Remove any third-party scripts you do not actively use
-- Keep third-party integrations updated
-- Limit the permissions granted to third-party services
-
-### 10. Create a Security Incident Response Plan
-
-Despite your best efforts, security incidents can still happen. Having a plan in place minimizes damage and recovery time.
-
-**Your plan should include:**
-- Who to contact if your site is hacked (developer, hosting provider, security service)
-- Steps to take your site offline if necessary
-- How to restore from backup
-- How to notify affected customers if their data was compromised
-- Post-incident review: what went wrong and how to prevent it from happening again
-
-## Common Security Myths Debunked
-
-### "I use a strong password, so I am safe"
-
-Strong passwords are important, but they are not enough. Hackers use phishing attacks, exploit software vulnerabilities, and bypass passwords through other means. Password security is one layer, not the complete solution.
-
-### "My hosting provider handles security"
-
-Hosting providers secure their servers, but they do not secure your website. You are responsible for your CMS, plugins, themes, content, and user accounts. Think of it like renting an apartment — the landlord secures the building, but you lock your own door.
-
-### "I am too small to be targeted"
-
-Automated bots do not discriminate by size. They scan millions of websites looking for any vulnerability. Small sites are actually more attractive because they are less likely to have security measures in place.
-
-### "Security plugins solve everything"
-
-Security plugins help, but they are not a complete solution. They should be part of a comprehensive security strategy that includes all the steps in this checklist.
-
-### "My site was built securely, so I do not need to think about it"
-
-Security is not a one-time setup — it is an ongoing process. New vulnerabilities are discovered daily. What was secure last month may not be secure today. Regular maintenance and updates are essential.
-
-## The Cost of a Security Breach
-
-A security breach costs far more than prevention. Here is what a breach can cost a Nigerian small business:
-
-- **Website downtime** — Lost sales while your site is offline. For an e-commerce business doing ₦50,000/day, a week of downtime costs ₦350,000.
-- **Recovery costs** — Hiring a developer to clean malware, restore data, and harden security typically costs ₦100,000 — ₦500,000.
-- **Reputation damage** — Customers lose trust in businesses that have been hacked. Some will never return. Rebuilding trust takes months of consistent effort.
-- **Legal liability** — If customer data is compromised, you may face legal liability. Nigeria's Data Protection Regulation imposes fines for data breaches.
-- **SEO penalty** — Google may blacklist your site if it detects malware. Recovering from a Google blacklist can take weeks or months.
-
-Compared to these costs, investing ₦50,000 — ₦100,000 per year in security (updates, monitoring, WAF, backups) is clearly worth it.
-
-## How Joetech Can Help
-
-At Joetech, we take security seriously in every website we build. Our standard builds include:
-
-- SSL certificate setup and configuration
-- Cloudflare WAF integration
-- Automated backup system
-- Security plugin configuration
-- Login hardening (limited attempts, two-factor authentication)
-- Regular security updates as part of our maintenance plans
-
-We also offer security audits for existing websites. If you are unsure whether your site is secure, [contact us](/contact) for an audit. We will identify vulnerabilities and recommend fixes.
-
-[Learn more about our web development services](/services) or [browse our maintenance plans](/services).
-
-**Next article:** [TikTok vs Instagram Reels vs YouTube Shorts: Where Should Nigerian Brands Focus in 2026?](/blog/tiktok-instagram-reels-youtube-shorts-2026)
+Blessing's site was back in thirty hours. She lost one day of online orders, which cost her roughly ₦180,000 in catering enquiries that week, and she paid ₦75,000 for the cleanup. What she did not lose was a customer — because she told them quickly, told them honestly, and fixed the door instead of just repainting the wall. A hack is not the end of a business. A hack handled badly is. The first 24 hours are where the difference is made, and now you know what they look like.
