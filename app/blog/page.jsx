@@ -4,27 +4,40 @@ import { getAllPosts, SITE_URL } from "../../lib/blog";
 
 export const revalidate = 3600;
 
-export const metadata = {
-  title:
-    "Blog — Tech Insights, AI Guides & Digital Marketing Tips | Joetech",
-  description:
-    "Explore Joetech's blog for expert insights on web development, app development, UI/UX design, digital marketing, and AI-powered tech education. Learn tech skills with AI.",
-  alternates: { canonical: `${SITE_URL}/blog` },
-  openGraph: {
-    type: "website",
-    title: "Joetech Blog — Tech Insights & AI-Powered Learning Guides",
+export async function generateMetadata({ searchParams }) {
+  const params = await searchParams;
+  // Filtered / paginated listing variants are duplicates of /blog —
+  // keep them crawlable but out of the index (fixes GSC "Duplicate
+  // without user-selected canonical" + soft-404 empty categories).
+  const filtered =
+    (parseInt(params.page) || 1) > 1 ||
+    params.category ||
+    params.tag ||
+    params.search;
+  return {
+    title:
+      "Blog — Tech Insights, AI Guides & Digital Marketing Tips | Joetech",
     description:
-      "Learn web development, app development, design, and digital marketing with AI. Expert guides and weekly tech insights from Joetech, Lagos.",
-    url: `${SITE_URL}/blog`,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Joetech Blog — Tech Insights & AI Learning Guides",
-    description:
-      "Expert guides on web dev, app dev, UI/UX, and digital marketing with AI.",
-  },
-  robots: { index: true, follow: true, "max-image-preview": "large" },
-};
+      "Explore Joetech's blog for expert insights on web development, app development, UI/UX design, digital marketing, and AI-powered tech education. Learn tech skills with AI.",
+    alternates: { canonical: `${SITE_URL}/blog` },
+    openGraph: {
+      type: "website",
+      title: "Joetech Blog — Tech Insights & AI-Powered Learning Guides",
+      description:
+        "Learn web development, app development, design, and digital marketing with AI. Expert guides and weekly tech insights from Joetech, Lagos.",
+      url: `${SITE_URL}/blog`,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Joetech Blog — Tech Insights & AI Learning Guides",
+      description:
+        "Expert guides on web dev, app dev, UI/UX, and digital marketing with AI.",
+    },
+    robots: filtered
+      ? { index: false, follow: true }
+      : { index: true, follow: true, "max-image-preview": "large" },
+  };
+}
 
 export default async function BlogListingPage({ searchParams }) {
   const params = await searchParams;
@@ -44,16 +57,16 @@ export default async function BlogListingPage({ searchParams }) {
   }
   if (tag) {
     filtered = filtered.filter((p) =>
-      p.tags?.some((t) => t.toLowerCase() === tag.toLowerCase())
+      p.tags?.some((t) => String(t).toLowerCase() === tag.toLowerCase())
     );
   }
   if (search) {
     const q = search.toLowerCase();
     filtered = filtered.filter(
       (p) =>
-        p.title?.toLowerCase().includes(q) ||
-        p.excerpt?.toLowerCase().includes(q) ||
-        p.tags?.some((t) => t.toLowerCase().includes(q))
+        (p.title || "").toLowerCase().includes(q) ||
+        (p.excerpt || "").toLowerCase().includes(q) ||
+        p.tags?.some((t) => String(t).toLowerCase().includes(q))
     );
   }
 
