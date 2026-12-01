@@ -6,20 +6,23 @@ import {
   FileText,
   Link2Off,
   Gauge,
+  Play,
+  MessagesSquare,
+  Store,
   TrendingUp,
   ArrowRight,
   CheckCircle,
 } from "lucide-react";
 
 export const metadata = {
-  title: "Free Business Tools for Nigerian Businesses | Joetech",
+  title: "Business Tools for Nigerian Businesses | Joetech",
   description:
     "Free online tools for Nigerian small businesses: create QR codes, digital business cards, invoices, receipts and quotations in minutes. No sign-up, no cost.",
   keywords:
     "free business tools Nigeria, free QR code generator Nigeria, free invoice generator Nigeria, free receipt generator Nigeria, digital business card Nigeria, free quotation generator",
   alternates: { canonical: "https://joetech360.ng/tools" },
   openGraph: {
-    title: "Free Business Tools for Nigerian Businesses | Joetech",
+    title: "Business Tools for Nigerian Businesses | Joetech",
     description:
       "Free online tools for Nigerian small businesses: QR codes, digital business cards, invoices, receipts and quotations. No sign-up, no cost.",
     url: "https://joetech360.ng/tools",
@@ -93,6 +96,33 @@ const comingSoonTools = [
   },
 ];
 
+const moreFromJoetech = [
+  {
+    name: "Videos",
+    href: "/videos",
+    icon: <Play className="w-8 h-8" />,
+    description:
+      "Watch Joetech's daily videos: practical guides for Nigerian small businesses on JoeTech Studio, and the day's Nigerian news on 360Headline.",
+    cta: "Watch videos",
+  },
+  {
+    name: "Forum",
+    href: "/forum",
+    icon: <MessagesSquare className="w-8 h-8" />,
+    description:
+      "Ask questions, share what you know, and meet other Nigerian business owners in the Joetech community forum.",
+    cta: "Visit the forum",
+  },
+  {
+    name: "Joetech Shops",
+    href: "/shops",
+    icon: <Store className="w-8 h-8" />,
+    description:
+      "Sell online in Nigeria. Open your own shop, list your products, take orders and get paid — all in one place.",
+    cta: "Visit Joetech Shops",
+  },
+];
+
 const steps = [
   {
     number: "1",
@@ -136,7 +166,7 @@ const faqs = [
   },
 ];
 
-export default function FreeToolsPage() {
+export default function ToolsPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
@@ -144,13 +174,13 @@ export default function FreeToolsPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 via-transparent to-indigo-600/20"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center">
           <p className="text-sm font-semibold uppercase tracking-widest text-blue-400 mb-4">
-            Free Tools by Joetech
+            Tools by Joetech
           </p>
           <h1 className="font-display text-4xl md:text-6xl font-bold text-white mb-6">
-            Free Tools
+            Tools
           </h1>
           <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            Free online tools for Nigerian small businesses. Create QR codes,
+            Online tools for Nigerian small businesses. Create QR codes,
             business cards, invoices, receipts and quotations in minutes — no
             sign-up, no cost.
           </p>
@@ -200,6 +230,45 @@ export default function FreeToolsPage() {
                   className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 mt-auto self-start"
                 >
                   Open tool
+                  <ArrowRight className="w-4 h-4" />
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* More from Joetech */}
+        <section className="py-16 md:py-20 border-t border-gray-100">
+          <div className="text-center mb-12">
+            <h2 className="font-display text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              More from Joetech
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Our videos, community forum and online shops — everything in
+              one place.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {moreFromJoetech.map((item) => (
+              <article
+                key={item.name}
+                className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-gray-100 flex flex-col h-full"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white flex items-center justify-center mb-6">
+                  {item.icon}
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                  {item.name}
+                </h3>
+                <p className="text-gray-600 leading-relaxed mb-6 flex-grow">
+                  {item.description}
+                </p>
+                <a
+                  href={item.href}
+                  className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 mt-auto self-start"
+                >
+                  {item.cta}
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </article>
