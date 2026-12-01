@@ -43,3 +43,5 @@ https://www.joetech.name.ng/* https://joetech360.ng/:splat 301!
 /blog/how-to-use-google-maps-business-profile-nigeria /blog/how-to-use-google-maps-get-found-nigeria 301!
 /blog/how-to-run-flash-sale-nigeria /blog/how-to-run-flash-sale-small-business-nigeria 301!
 /blog/how-to-price-website-nigeria /blog/website-pricing-nigeria-honest-breakdown 301!
+/shops https://cute-pegasus-b5ab94.netlify.app/ 301!
+/shops/* https://cute-pegasus-b5ab94.netlify.app/:splat 301!
