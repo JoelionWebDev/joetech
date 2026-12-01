@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { name: "Blog", href: "/blog" },
   { name: "Videos", href: "/videos" },
   { name: "Forum", href: "/forum" },
-  { name: "Free Tools", href: "/tools" },
+  { name: "Tools", href: "/tools" },
   { name: "Contact", href: "/contact" },
 ];
 
