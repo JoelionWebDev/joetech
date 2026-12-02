@@ -96,33 +96,6 @@ const comingSoonTools = [
   },
 ];
 
-const moreFromJoetech = [
-  {
-    name: "Videos",
-    href: "/videos",
-    icon: <Play className="w-8 h-8" />,
-    description:
-      "Watch Joetech's daily videos: practical guides for Nigerian small businesses on JoeTech Studio, and the day's Nigerian news on 360Headline.",
-    cta: "Watch videos",
-  },
-  {
-    name: "Forum",
-    href: "/forum",
-    icon: <MessagesSquare className="w-8 h-8" />,
-    description:
-      "Ask questions, share what you know, and meet other Nigerian business owners in the Joetech community forum.",
-    cta: "Visit the forum",
-  },
-  {
-    name: "Joetech Shops",
-    href: "/shops",
-    icon: <Store className="w-8 h-8" />,
-    description:
-      "Sell online in Nigeria. Open your own shop, list your products, take orders and get paid — all in one place.",
-    cta: "Visit Joetech Shops",
-  },
-];
-
 const steps = [
   {
     number: "1",
@@ -184,6 +157,32 @@ export default function ToolsPage() {
             business cards, invoices, receipts and quotations in minutes — no
             sign-up, no cost.
           </p>
+          <nav
+            aria-label="More from Joetech"
+            className="mt-8 flex flex-wrap items-center justify-center gap-3"
+          >
+            <a
+              href="/videos"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-gray-900"
+            >
+              <Play className="w-4 h-4" />
+              Videos
+            </a>
+            <a
+              href="/forum"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-gray-900"
+            >
+              <MessagesSquare className="w-4 h-4" />
+              Forum
+            </a>
+            <a
+              href="/shops"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-gray-900"
+            >
+              <Store className="w-4 h-4" />
+              Joetech Shops
+            </a>
+          </nav>
         </div>
       </section>
 
@@ -230,45 +229,6 @@ export default function ToolsPage() {
                   className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 mt-auto self-start"
                 >
                   Open tool
-                  <ArrowRight className="w-4 h-4" />
-                </a>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        {/* More from Joetech */}
-        <section className="py-16 md:py-20 border-t border-gray-100">
-          <div className="text-center mb-12">
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              More from Joetech
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Our videos, community forum and online shops — everything in
-              one place.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {moreFromJoetech.map((item) => (
-              <article
-                key={item.name}
-                className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-gray-100 flex flex-col h-full"
-              >
-                <div className="w-14 h-14 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-700 text-white flex items-center justify-center mb-6">
-                  {item.icon}
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  {item.name}
-                </h3>
-                <p className="text-gray-600 leading-relaxed mb-6 flex-grow">
-                  {item.description}
-                </p>
-                <a
-                  href={item.href}
-                  className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full font-semibold hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 mt-auto self-start"
-                >
-                  {item.cta}
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </article>
