@@ -2,6 +2,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Head from "next/head";
 import Image from "next/image";
+import OngoingProjects from "../components/OngoingProjects";
 
 // ─── Intersection Observer Hook ───────────────────────────────────────────────
 const useInView = (threshold = 0.1) => {
@@ -581,6 +582,8 @@ export default function JoetechProjectsPage() {
               ))}
             </div>
           </section>
+
+          <OngoingProjects />
 
           {/* ── CLIENTS TICKER ── */}
           <section
