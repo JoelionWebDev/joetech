@@ -1,0 +1,110 @@
+---
+title: "Why Your Website Shows 'Not Secure' — and What That Warning Costs You"
+slug: website-shows-not-secure-warning-cost-nigeria
+excerpt: "A ₦4,500 screen guard sale lost in 12 seconds shows how one browser warning can quietly drain a small shop's orders every single week."
+publishDate: "2026-12-07"
+updatedDate: "2026-12-07"
+author: "Igono Joel"
+category: "Web Development"
+tags:
+  - "website not secure warning"
+  - "SSL certificate Nigeria"
+  - "HTTPS for small business"
+  - "Onitsha business"
+  - "website security Nigeria"
+readingTime: "13 min read"
+coverImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80"
+metaTitle: "Why Your Website Shows 'Not Secure' — and What That Warning Costs You | Joetech"
+metaDescription: "Chrome flags plain HTTP sites as Not Secure. Here is what that warning does to a small shop's sales and how to fix it for free."
+canonicalUrl: "https://joetech360.ng/blog/website-shows-not-secure-warning-cost-nigeria"
+keywords: "not secure warning, SSL certificate, HTTPS, Chrome not secure, website security Nigeria, Let's Encrypt, small business website"
+featured: false
+---
+
+₦4,500. That was the price of the screen guard, and the sale was already done in the customer's head. She had found the shop's website from a Google search, checked the price, and tapped the WhatsApp button to place the order. Then the browser stopped her with two grey words beside the address bar: "Not Secure". She closed the tab, walked to the next shop on the street, and bought the same screen guard there. Twelve seconds. That is how long the warning needed to undo a morning of marketing.
+
+The shop is a phone accessories shop in Onitsha (an illustrative example). The owner, let us call him Chidi, sells phone cases, chargers, earphones, screen guards and power banks from a small shop near the main market. He paid a developer to build him a website so customers could see his prices before they came in. The site works. The pictures load. The phone number is correct. But every visitor who opens it on Chrome sees "Not Secure" next to the address, and a growing number of them leave without doing anything.
+
+Chidi did not know the warning was there until a customer told him. He had only ever opened the site on his own phone, where the browser had quietly remembered it. His customers, opening it for the first time, got the full treatment: a grey warning, and if they tried to fill in the order form, a sharper message telling them the connection was not private. Some of them called him to ask whether the site was real. Most simply left.
+
+## What the Warning Actually Means
+
+"Not Secure" does not mean the website has been hacked. It does not mean the owner is a fraudster. It means the connection between the visitor's browser and the website is not encrypted. When a site runs on plain HTTP instead of HTTPS, everything that travels between the two — the pages the visitor reads, anything they type into a form — moves in plain text. Anyone sitting on the same public Wi-Fi, or anywhere along the route, could read it.
+
+Browsers decided years ago that this was no longer acceptable as the default. Google Chrome has marked plain HTTP pages "Not Secure" since Chrome 68, which arrived in 2018. That was eight years ago, and the warning has only become more visible since. Other browsers followed the same path. Today, a site without HTTPS is the exception, and browsers treat it as one.
+
+The fix is a certificate called an SSL/TLS certificate. When a site has one, the browser shows a padlock instead of the warning, and the address starts with https:// instead of http://. The certificate proves the site is who it claims to be and scrambles the traffic so it cannot be read in transit.
+
+## The Arithmetic of a Warning
+
+Chidi's shop gives us a clean way to price the problem, because his numbers are small and easy to follow. He told me his website gets about 140 visitors a week — people who find it through Google or from the link on his shop's flyer. Of those, roughly 40 tap the WhatsApp button or the order form. That is the group that matters, because they are the ones with money in their hand.
+
+Here is where the warning bites. Chidi started asking the customers who did reach him how they found the shop, and he started asking a few of the ones who walked in off the street whether they had seen the website first. Over two weeks, he counted 23 people who said they had opened the site, seen the warning, and decided not to order online. Some came to the shop instead. Nine of them did not come at all.
+
+Nine lost orders in two weeks. His average order is ₦6,800 — a screen guard and a case, or a charger and earphones. Nine orders at ₦6,800 is ₦61,200 in two weeks. Stretch that over a month and it is roughly ₦122,400 of sales that never happened. His profit margin on accessories is about 35%, so the lost profit is around ₦42,800 a month. The certificate that would remove the warning costs him nothing.
+
+Those figures are Chidi's own arithmetic from his own shop (an illustrative example), not a national survey. Your numbers will be different. But the shape of the loss is the same for any small shop with a website: the warning does not stop all your visitors. It stops the careful ones — the first-time buyers, the people paying with a card, the ones who have been scammed before and now check for the padlock before they type anything. Those are exactly the customers a growing shop needs most.
+
+There is a second cost that is harder to count but just as real. Google has said for years that HTTPS is a ranking signal. A site on plain HTTP does not get banned from search results, but when two shops sell the same phone case and one has HTTPS and the other does not, the secure one has an edge. Chidi's site was already fighting for attention against bigger sellers. The warning handed his competitors one more advantage, for free.
+
+### The Customers Who Notice First
+
+Not every visitor cares. Regular customers who already know Chidi will tap past the warning without a second thought. The people who care are the ones you have not met yet. A first-time buyer in Onitsha who found your site through Google has no reason to trust you. The padlock is the first piece of evidence they see, and it arrives before your prices, your pictures, or your reviews.
+
+Card payments make this sharper still. If your site takes payment through a gateway, the payment page itself is usually secure — the gateway handles that part. But the customer decides whether to trust you long before they reach the payment page. They decide on your homepage, in the first three seconds. A "Not Secure" label in those three seconds is a bad start to a trust conversation.
+
+There is also the form problem. If your site has a contact form, an order form, or a booking form, Chrome's warning gets louder on those pages. A visitor typing their name, phone number and address into a form flagged as not secure has every reason to stop. Chidi's order form was the page where the warning cost him most, because it asked for exactly the details a cautious person guards.
+
+## Why So Many Small Business Sites Still Show It
+
+If the fix is free, why does the warning still appear on so many Nigerian small business websites? The answer is usually one of three things, and none of them is the owner's fault.
+
+First, the site was built years ago, when the developer set it up on plain HTTP and nobody ever went back to change it. The owner never saw the warning because browsers remember sites you visit often and soften the display. New visitors get the full warning; the owner never does.
+
+Second, the certificate expired. Certificates are not forever. The free ones last 90 days and renew automatically when they are set up properly, but if the automatic renewal breaks — the hosting changed, the domain settings moved, a plugin was removed — the certificate quietly lapses and the warning comes back. The owner finds out from a customer, weeks later.
+
+Third, the site has mixed content. The certificate is installed and the homepage loads with a padlock, but one image, one script, or one stylesheet still loads over plain HTTP. The browser sees the insecure piece and downgrades the whole page. This is common on sites built by copying old code or embedding widgets from other sites. It looks fixed to the owner and broken to the visitor.
+
+None of these are hard to fix. All of them stay broken for months because nobody is watching. A website is not a shop sign you paint once and forget. It needs a check every now and then, the same way a shop needs its shelves dusted.
+
+## The Free Fix: Let's Encrypt
+
+Here is the part that surprises most small business owners. A proper certificate costs nothing. Let's Encrypt is a free, automated, non-profit certificate authority. Its certificates are domain-validated (DV), which means they confirm you control the domain name, and they are valid for 90 days, renewing automatically through a protocol called ACME. Certbot is the common client that handles the renewal. You can read how it works at [letsencrypt.org](https://letsencrypt.org) and a plain-language explanation of the process at [Square Cloud's guide to how Let's Encrypt works](https://squarecloud.app/en/learning/networking/how-lets-encrypt-works).
+
+Ninety days sounds short, but that is by design. Short-lived certificates that renew themselves are safer than long-lived ones that sit forgotten until they expire. When the setup is done right, you never think about it again. The renewal happens in the background, usually every 60 days, before the old certificate runs out.
+
+Most Nigerian hosting companies already include a free Let's Encrypt certificate with their hosting plans. If your site is hosted with a company that offers cPanel, Plesk, or a managed WordPress plan, the certificate is often one click away in the control panel, under a section called SSL/TLS or Security. Some hosts install it automatically for every new site. If yours did not, the fix is usually a support ticket that reads: "Please install a free Let's Encrypt SSL certificate on my domain." That ticket costs nothing and takes a host support team minutes.
+
+If your site is on a platform like a website builder, the certificate is normally included and managed by the platform. If the warning still shows, the problem is usually a setting — the site is still set to load over HTTP, or the domain was connected without the secure option switched on. The platform's help pages will have a page on it, and their support team will have fixed the same problem a hundred times.
+
+One thing is worth paying for: the hour of a developer's time to check that the fix actually worked — every page, the forms, the images, the checkout. A certificate installed but not enforced is half a job. The developer should force all traffic to HTTPS, so anyone typing the old http:// address is redirected to the secure version, and check for mixed content. That check is the part most owners skip, and it is the part that decides whether the warning is truly gone.
+
+## What a .ng Domain Changes — and What It Does Not
+
+Chidi's site runs on a .ng domain, and a question he asked early on was whether the Nigerian domain made the problem worse. It does not. The "Not Secure" warning is about encryption, not about which country your domain ends in. A .com, a .com.ng, and a .ng domain all get the same treatment: no certificate, no padlock.
+
+What matters is where the domain is registered and where the site is hosted. A .ng domain is registered through NIRA, the Nigeria Internet Registration Association, which manages the .ng registry. The registration is separate from the certificate. You can have a .ng domain and a free Let's Encrypt certificate, and the two have nothing to do with each other. If someone tells you a .ng domain needs a special or paid certificate, that is not true. The free certificate works the same on every domain.
+
+### A Checklist Before You Call Anyone
+
+Before you pay a developer or open a support ticket, spend ten minutes checking the problem yourself. Open your website in a private or incognito browser window, so you see it the way a first-time visitor does. Look at the address bar. If you see "Not Secure", click the warning icon and read what the browser says. It will usually tell you the connection is not private or the certificate is missing or expired.
+
+Then open three more pages: your contact or order page, a page with a form, and your checkout or payment page if you have one. The warning can appear on one page and not another, and the form pages are where it costs you most. Write down which pages show it. That list is what you hand to your developer or your host, and it turns a vague complaint into a job with a clear end.
+
+While you are there, check the site on your phone too. Most of your customers will visit on a phone, and mobile browsers show the warning just as clearly. If the padlock appears on desktop but not on mobile, or the other way round, say so in the ticket. That detail saves a round of back and forth.
+
+## How to Tell the Fix Has Worked
+
+After the certificate is installed, check the same pages again in a private window. Every page should show a padlock, and the address should start with https://. Click the padlock and confirm it says the connection is secure and the certificate is valid. Then type the old http:// address into the browser and confirm it redirects to the https:// version automatically. If it loads the insecure version instead, the job is not finished.
+
+Check the forms once more. Fill in the order form with test details and confirm no warning appears while you type. Then ask one regular customer to open the site and tell you what they see. They are your best test, because they will open it the way a stranger does — no saved history, no memory of the site, just the warning or the padlock.
+
+Set a reminder to repeat this check every three months. Certificates renew automatically, but automatic things fail silently. A calendar reminder on the first Monday of each quarter costs nothing and catches the problem in days instead of months. If you use a developer for site maintenance, ask them to include a certificate check in their routine. It takes two minutes.
+
+## What Chidi Did Next
+
+Chidi's fix took one afternoon. His host installed the free certificate, his developer forced HTTPS across the site and fixed two images that were still loading over HTTP. The warning disappeared. The next week, his website orders went from 40 taps to 52, and three of the customers who ordered said they had visited the site before but only felt comfortable ordering once the warning was gone.
+
+Your site may not be a phone accessories shop in Onitsha. It might be a fashion store, a bakery, a pharmacy, or a cleaning service. The warning does not care what you sell. It shows up the same way for all of them, and it costs you the same kind of customer: the careful first-time buyer who was ready to pay until the browser told them not to. A free certificate, an afternoon of work, and a quarterly check is a small price for keeping those customers. If you have never opened your own site in a private window, do it today. What you see there is what your next customer sees too.
+
+For more on getting customers to trust your online presence, see [how to get customer reviews on your Google Business Profile](/blog/how-to-get-customer-reviews-google-business-profile-nigeria) and [Google Business Profile vs website: which one your business needs first](/blog/google-business-profile-vs-website-nigeria). If you take payments through your site, read [collect payments on your website in Nigeria](/blog/collect-payments-website-nigeria) to make sure the payment side is as solid as the security side.
