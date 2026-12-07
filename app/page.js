@@ -9,6 +9,7 @@ import TestimonialsSection from "./components/Testimony";
 import ContactSection from "./components/Contact";
 import CTABanner from "./components/CalltoAction";
 import LearnTech from "./components/LearnTech";
+import OngoingProjects from "./components/OngoingProjects";
 import FadeInSection from "../components/FadeInSection";
 
 // Homepage title and description are kept short so Google shows them in
@@ -24,6 +25,7 @@ const page = () => {
     <div>
       <Hero />
       <FadeInSection><FeaturedServices /></FadeInSection>
+      <FadeInSection><OngoingProjects /></FadeInSection>
       <FadeInSection><LearnTech /></FadeInSection>
       <FadeInSection delay={100}><AboutSection /></FadeInSection>
       <FadeInSection delay={100}><ProjectsPortfolio /></FadeInSection>
