@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import StaggerGrid from "../../components/StaggerGrid";
 import FadeInSection from "../../components/FadeInSection";
+import OngoingProjects from "../components/OngoingProjects";
 
 export const metadata = {
   title: "Our Services - Business Digital Branding: Websites, Graphics, Advertising & Apps | Joetech",
@@ -537,6 +538,8 @@ const JoetechServicesPage = () => {
           </div>
         </section>
       </main>
+
+      <OngoingProjects />
     </div>
   );
 };
