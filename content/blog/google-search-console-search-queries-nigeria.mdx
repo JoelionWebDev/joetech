@@ -1,0 +1,134 @@
+---
+title: "What Are People Typing to Find Your Website? Search Console Already Knows"
+slug: google-search-console-search-queries-nigeria
+excerpt: "Google Search Console records the exact words people type before they land on your site — for free. For a restaurant in Warri, that list is a menu of what customers actually want. Here is how to open the Performance report, read the Queries tab, and turn the numbers into new customers."
+publishDate: "2026-12-09"
+updatedDate: "2026-12-09"
+author: "Igono Joel"
+category: "Digital Marketing"
+tags:
+  - "google search console"
+  - "seo nigeria"
+  - "search queries"
+  - "website traffic"
+  - "small business seo"
+readingTime: "12 min read"
+coverImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80"
+metaTitle: "What Are People Typing to Find Your Website? Search Console Already Knows | Joetech"
+metaDescription: "Google Search Console records the exact words people type before they land on your site — for free. For a restaurant in Warri, that list is a menu of what customers actually want. Here is how to open the Performance report, read the Queries tab, and turn the numbers into new customers."
+canonicalUrl: "https://joetech360.ng/blog/google-search-console-search-queries-nigeria"
+keywords: "Google Search Console, Performance report, search queries, clicks impressions CTR, SEO Nigeria, Warri restaurant"
+featured: false
+---
+
+"restaurants in Warri open now."
+
+Oghene (an illustrative example) types those five words into Google one evening, from the kitchen of his restaurant in Warri, Delta State, while the evening orders are coming in. His place serves banga soup, starch, grilled catfish and pepper soup, and it has a small website with the menu, prices and a phone number. He wants to know whether his own site shows up for that search. It does not — not on the first page, anyway. What he does not know yet is that the answer to a better question is sitting in a free Google tool he has never opened: not "does my site rank for the words I guessed?" but "what words are people already typing that bring them to my site?"
+
+That tool is Google Search Console, and the report that answers the question is the Performance report. It is free, it uses Google's own data rather than any third-party estimate, and it keeps 16 months of history. This post walks through it step by step, using Oghene's restaurant as the running example.
+
+## First, prove you own the site
+
+Search Console only shows data for sites you have verified, which means proving to Google that you control the property. Go to search.google.com/search-console, sign in with the Google account that should own the property, and add a property. There are two kinds.
+
+A Domain property is entered as the bare domain, such as `ogheneskitchen.com`, with no `https://` and no `www`. It covers every protocol and every subdomain — `www`, `shop`, `blog` and all paths below them — and it can only be verified with a DNS TXT record. A URL-prefix property is entered as the full address, such as `https://www.ogheneskitchen.com/`, covers only that exact prefix, and can be verified in several ways: an HTML file uploaded to the site root, an HTML meta tag pasted into the home page's `<head>`, an existing Google Analytics tag, a Google Tag Manager container, or DNS.
+
+If you can edit your domain's DNS settings, choose the Domain property; one TXT record covers everything. If you cannot reach DNS — for example, someone else bought the domain for you — choose the URL-prefix property and use the HTML tag, which most WordPress SEO plugins, including Rank Math and Yoast, have a field for. Add the record or tag, click Verify, and leave it in place: Search Console re-checks verification from time to time, and a theme change that drops the tag can break it. For the full method-by-method walkthrough, see [how to set up and verify Search Console](https://www.crawlspider.com/search-console-setup-verification/).
+
+New sites show little or no data for the first few days. That is normal. Search Console collects data from the day you verify, not before, so verify now even if the site is new — the history starts building from today.
+
+## Opening the Performance report
+
+In the left menu, open Performance, then Search results. The default view shows the last 3 months. Above the chart are four numbers you can switch on and off: total clicks, total impressions, average CTR and average position. Below the chart is a table with tabs: Queries, Pages, Countries, Devices, Search appearance and Dates. The Queries tab is where this post lives.
+
+Google's own help page defines the four numbers plainly, and the definitions matter, because each one counts something slightly different from what the label suggests. The [Performance report help page](https://support.google.com/webmasters/answer/7576553/) is the source to trust if a number ever looks strange.
+
+### Clicks
+
+A click is counted when someone clicks a result that takes them out of Google to your site. Clicks on paid results are not counted here. If a visitor clicks through, goes back, and clicks again, Google deduplicates some of that behaviour, so clicks are close to visits but not identical to them.
+
+### Impressions
+
+An impression means a link to your site appeared on a page of results the searcher loaded. It does not mean the person saw it. A result below the fold only counts as an impression when the searcher scrolls far enough for it to come into view. Impressions measure how often Google showed you, which is close to demand for the queries you rank for.
+
+### Average CTR
+
+Click-through rate is clicks divided by impressions, expressed as a percentage. It is calculated, not reported separately, and it depends heavily on position and on what else is on the results page — maps, images, other businesses. Compare a page with your own pages at similar positions, not with a published average.
+
+### Average position
+
+Position is the topmost spot a link to your site held in the results, averaged over every impression. Position 1 is the top. The average mixes every search, place and device, so a page can sit at position 3 for one query and position 28 for another, and the average hides both facts. Always read position next to a specific query, never on its own.
+
+## Reading the Queries tab
+
+Click the Queries tab and sort by clicks. Each row is one search query, with four columns: clicks, impressions, CTR and position. Here is what Oghene sees in an illustrative month of data for his restaurant site.
+
+| Query | Clicks | Impressions | CTR | Avg. position |
+|---|---|---|---|---|
+| oghenes kitchen warri | 86 | 120 | 71.7% | 1.2 |
+| banga soup warri | 41 | 890 | 4.6% | 6.8 |
+| restaurants in warri | 22 | 1,450 | 1.5% | 9.4 |
+| grilled catfish warri | 18 | 310 | 5.8% | 5.1 |
+| starch and banga soup near me | 12 | 240 | 5.0% | 7.3 |
+| pepper soup joint warri | 9 | 180 | 5.0% | 8.6 |
+| best restaurant in warri | 4 | 620 | 0.6% | 12.5 |
+
+These figures are illustrative, but the pattern they show is the pattern real reports show. Read the table in three passes.
+
+First pass: sort by clicks. The searches that already bring visits are "oghenes kitchen warri" with 86 clicks, "banga soup warri" with 41, and "restaurants in warri" with 22. The first is people who already know the name. The other two are strangers finding him through food. Those strangers are the growth.
+
+Second pass: sort by impressions. "Restaurants in warri" appeared 1,450 times and earned only 22 clicks — a CTR of 1.5% at position 9.4, near the bottom of page one. "Best restaurant in warri" appeared 620 times, earned 4 clicks, and sits at position 12.5, on page two. High impressions with low position means Google already considers the site relevant to that search; it just does not consider it good enough to show near the top yet. That is a page worth improving, not a query worth abandoning.
+
+Third pass: look for the near-wins. "Banga soup warri" sits at position 6.8 with 890 impressions and a 4.6% CTR. "Grilled catfish warri" sits at position 5.1 with 310 impressions. A page that moves from position 7 to position 3 typically earns several times the clicks on the same impressions, because most searchers never scroll past the first few results. The near-wins — positions 4 to 10 with real impression volume — are the cheapest traffic on the table.
+
+## Click a row and the report answers back
+
+The most useful move in the whole report is also the least obvious: click a query, then switch tabs. Clicking "banga soup warri" filters the entire report to that query, and the Pages tab then shows which of your pages Google shows for it. Clicking a page and opening Queries shows every search that page ranks for. That two-way look is how you find mismatches: a query bringing traffic to the wrong page, such as "grilled catfish warri" landing on the homepage instead of the catfish page, or a page ranking for searches it does not really answer.
+
+Oghene finds exactly that. "Pepper soup joint warri" sends visitors to his homepage, because he has never written a page about pepper soup. The homepage mentions it in one line. A dedicated page — pepper soup varieties, prices from ₦3,500 a bowl, opening hours, photos, and the Warri address — would give Google something real to rank, and it would give the visitor what they actually searched for.
+
+## The filters that do the heavy lifting
+
+The filter bar above the chart turns the report from a list into a tool. Four filters cover most of what a small business needs.
+
+Filter by query, using "containing". Type "warri" and the table narrows to searches that include Warri. Type "soup" and you see every soup search in one view. This is how you check whether the town name in your searches is the one customers use — Oghene discovers that "Warri" beats "Delta" in his queries by 9 to 1, so his pages should say Warri first.
+
+Filter by page to audit one page at a time. Open the menu page, filter to it, and read every query it ranks for. A menu page ranking for "banga soup price" but not "banga soup warri" tells you the page needs the town name in its title and headings.
+
+Filter by device. If 7 out of 10 clicks come from phones — typical for a restaurant — then the menu page must load fast and read well on a small screen. A page that is fine on a laptop and broken on a phone loses the majority of its visitors.
+
+Compare date ranges. Set the date picker to the last 28 days and compare with the previous period, or compare with the same period last year. A query that rose from 40 impressions to 400 in a month is a trend worth feeding with a new page. A page whose clicks halved after a redesign is a warning worth investigating the same day.
+
+## What the report leaves out
+
+Three gaps catch every beginner. First, Google hides some rare queries to protect user privacy, so the rows in the table rarely add up to the totals in the chart. If the chart says 569 clicks and the rows add to 499, the missing 70 came from hidden queries. The totals are right; the detail is incomplete.
+
+Second, data goes back 16 months and no further. Older data is deleted, so export anything you want to keep. The export button downloads up to 1,000 rows per table — enough for a small business, and a good reason to save a copy every quarter.
+
+Third, the newest data is preliminary. The last few days can still change, and the 24-hour view shows recent numbers as a dotted line. Never make a big decision — rewriting a page, killing a dish from the menu — on two days of data.
+
+## Turning queries into pages: Oghene's next month
+
+The report is only useful if it changes what gets published. From the illustrative table above, Oghene's work list writes itself.
+
+One, build a page for the near-win. "Banga soup warri" at position 6.8 with 890 impressions deserves a proper page: the dish, the price — ₦6,500 with starch, ₦5,000 without — photos of the real pot, opening hours, and the Warri address. The page should answer the search in its title, its first paragraph and its headings.
+
+Two, fix the mismatch. "Pepper soup joint warri" lands on the homepage. Give it its own page with the varieties — catfish, goat meat, chicken — priced from ₦3,500, and link it from the menu.
+
+Three, strengthen the page behind "restaurants in warri". At position 9.4 with 1,450 impressions, the homepage is the page Google shows, and it is one good rewrite away from page-one visibility: a clear title with Warri in it, the signature dishes named, and the Google Business Profile kept up to date with the same address, phone number and hours, so Google trusts the listing.
+
+Four, stop chasing the wrong query. "Best restaurant in warri" at position 12.5 with 620 impressions looks tempting, but it is a comparison query, and a single restaurant rarely wins it. The better play is to win the food searches — banga soup, catfish, pepper soup — where the restaurant can be the best answer rather than one name in a list.
+
+Five, repeat monthly. Open the report on the first Monday of each month, sort by impressions, and note the three queries with the most impressions and a position between 4 and 10. Those three are the next three pages, or the next three page improvements. Over a year, that is 36 pages or improvements, each aimed at a search Google has already told you people are making.
+
+## A checklist before you close the tab
+
+- The site is verified, and the verification record or tag is still in place.
+- The date range is the last 28 days or the last 3 months, not the default you never changed.
+- All four numbers — clicks, impressions, CTR, average position — are switched on.
+- The Queries tab is sorted by clicks first, then by impressions.
+- Three near-win queries (positions 4 to 10, real impression volume) are written down.
+- One clicked query has been followed to its page, and the page matches what the searcher wanted.
+- The newest data is treated as preliminary, and the table is exported before the 16-month window drops it.
+
+Search Console will not write your pages for you, and it will not tell you which dish to cook. What it does, for free, is replace guessing with evidence: the exact words people typed, how often your site appeared, how often it was clicked, and where it stood. Oghene typed "restaurants in Warri open now" expecting to check a ranking. The report answered a better question — what his customers are already searching for — and the next month of work follows from that list, not from a hunch. If your site is not verified yet, start there, then submit your sitemap so Google can find every page: our guide to [submitting your sitemap to Search Console](/blog/how-to-submit-sitemap-google-search-console) takes about 5 minutes. For the wider picture, read [basic SEO for your small business website](/blog/how-to-do-basic-seo-small-business-website-nigeria), [how to find the keywords your customers search on Google](/blog/how-to-find-keywords-customers-search-google-nigeria), and the [2026 guide to local SEO for Nigerian businesses](/blog/complete-2026-guide-local-seo-nigerian-businesses). Joetech's free sitemap generator at /tools/sitemap-generator builds the file you submit.

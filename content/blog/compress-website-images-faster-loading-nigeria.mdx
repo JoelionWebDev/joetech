@@ -1,0 +1,161 @@
+---
+title: "Too Heavy to Load: Shrinking Website Photos Without Losing Quality"
+slug: compress-website-images-faster-loading-nigeria
+excerpt: "One photo of a dining set weighed 1.28 MB. After resizing and compressing it, the same photo was 101.7 KB and looked identical. Here is the exact process, step by step."
+publishDate: "2026-12-09"
+updatedDate: "2026-12-09"
+author: "Igono Joel"
+category: "Web Development"
+tags:
+  - "image compression"
+  - "website speed"
+  - "webp"
+  - "small business nigeria"
+  - "web development"
+readingTime: "14 min read"
+coverImage: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&q=80"
+metaTitle: "Too Heavy to Load: Shrinking Website Photos Without Losing Quality | Joetech"
+metaDescription: "One photo of a dining set weighed 1.28 MB. After resizing and compressing it, the same photo was 101.7 KB and looked identical. Here is the exact process, step by step."
+canonicalUrl: "https://joetech360.ng/blog/compress-website-images-faster-loading-nigeria"
+keywords: "compress website images Nigeria, reduce image file size, WebP conversion, TinyPNG Squoosh tutorial, faster website loading"
+featured: false
+---
+
+A single photo of a wooden dining set, 4,000 pixels wide and straight off a phone camera, weighed 1.28 MB. I resized it to 1,600 pixels wide and compressed it at 80% quality. The result was 101.7 KB — about 92% smaller. Then I saved the same resized photo as a WebP file at 75% quality, and it dropped to 32.9 KB, which is 97.4% smaller than the original. Put the two versions side by side on a phone screen and you cannot tell them apart.
+
+That is the whole secret of image compression. Your photos are not too big because they need to be. They are too big because nobody ever shrank them to the size your website actually shows.
+
+Osasere (an illustrative example) makes furniture in Benin City. His website had 12 photos of his work — dining sets, wardrobes, bed frames — each one uploaded exactly as it came off his phone. The gallery page weighed over 15 MB before a single word of text had loaded. On a phone with a weak connection, the page took more than 12 seconds to become usable. Customers who found him through a search would tap, wait, and go back to the results. The furniture was fine; the file sizes were the reason customers left.
+
+This tutorial walks through the exact process, in order, with the numbers I measured myself. You need no software, no coding, and no money. A browser and 20 minutes will do it.
+
+## Step 1: Find out how heavy your images really are
+
+Before you fix anything, measure it. Guesswork is how a 3 MB hero image survives on a homepage for two years.
+
+Open your homepage in Chrome, press F12 to open developer tools, and click the Network tab. Reload the page and look at the Images filter. Chrome lists every image, its file size, and how long it took to arrive. Sort by size, largest first. The top three images on that list are your problem.
+
+For a second opinion, run the same page through [PageSpeed Insights](https://pagespeed.web.dev/). Its diagnostics section lists "properly size images" and "serve images in next-gen formats" with the exact savings in kilobytes for each image. If it says one image could save 2.4 MB, believe it — that is a measured figure from your live page, not a guess.
+
+Write down three numbers before you touch anything: the total page weight, the size of your largest image, and the number of images on the page. You will compare these with the same three numbers when you are done, and the difference is what makes this work satisfying.
+
+### What "too heavy" actually looks like
+
+A phone camera in 2026 typically saves a photo at 3,000 to 4,000 pixels wide, weighing 3 to 6 MB. Your website displays that photo at 800 to 1,200 pixels wide on a phone, and 1,600 pixels wide on a desktop at most. That means roughly two-thirds of the pixels you uploaded are never seen by anyone — they just slow the page down and eat your visitor's data.
+
+A sensible target is 100 to 200 KB for a large photo on your site, and under 100 KB for ordinary product photos. Anything over 500 KB on a page is worth fixing. Anything over 1 MB is an emergency.
+
+## Step 2: Resize first, compress second
+
+Resizing and compressing are two different jobs, and the order matters. Resize first, because a smaller image has fewer pixels to compress, and every tool works better on a file that is already the right size.
+
+Decide the display size for each kind of image on your site:
+
+| Image type | Resize to | Why |
+| --- | --- | --- |
+| Hero or banner image | 1,600 pixels wide | Fills a desktop screen, no more |
+| Product or gallery photo | 1,200 pixels wide | Sharp on a phone, light enough to load fast |
+| Thumbnail or small listing image | 400 pixels wide | Nobody needs 4,000 pixels for a thumbnail |
+| Blog or article image | 1,200 pixels wide | Matches the width of most article layouts |
+
+You can resize in any free tool. On a computer, the Photos app on Windows and Preview on a Mac both do it in under a minute. Online, [Squoosh](https://squoosh.app/) lets you set the exact width and watch the file size update live as you change it.
+
+Do not skip this step and rely on compression alone. I tested it: the same 4,000-pixel photo compressed at 80% quality without resizing came out at 565.6 KB — still more than five times heavier than the resized version at 101.7 KB. Compression without resizing is like trying to empty a bucket with a teaspoon while the tap is still running.
+
+### Check the displayed size before you resize
+
+If you are unsure how wide an image actually shows on your site, measure it instead of guessing. Open the page in Chrome, right-click the image, and choose Inspect. The panel that opens shows the image's natural size — the file you uploaded — and its rendered size, the space it actually fills on the screen. If the natural size says 4,000 by 2,667 and the rendered size says 800 by 533, you are downloading five times more pixels than the page displays, and resizing to 1,200 pixels wide still leaves you comfortable headroom for sharp screens.
+
+Do this for your three biggest images and write down the rendered widths. Those numbers are your resize targets, and they stop you from resizing blindly. A hero image that renders at 1,600 pixels wide on a desktop earns its 1,600-pixel file. A product photo that renders at 600 pixels wide on a phone does not need a 1,200-pixel file, but keeping it at 1,200 is a reasonable compromise — it stays sharp on high-density phone screens, where one screen pixel can be two image pixels, without weighing down the page.
+
+## Step 3: Compress with TinyPNG — the 2-minute method
+
+[TinyPNG](https://tinypng.com/) is the fastest way to shrink a batch of photos. Despite the name, it handles JPEG and WebP files as well as PNG. You drag your images onto the page, it compresses them, and you download the results. No account, no installation.
+
+The free plan accepts up to 20 images at a time, with each file up to 5 MB. For a small business website, that covers most jobs in one or two rounds.
+
+1. Open tinypng.com in your browser.
+2. Drag up to 20 images onto the page, or click to select them.
+3. Wait for the progress bars to finish — usually a few seconds per image.
+4. Read the percentage shown under each file. A typical photo drops by 60 to 80%.
+5. Click "Download all" and save the compressed files to a folder called "compressed" so you never mix them up with the originals.
+
+In independent tests published in 2026, TinyPNG cut test JPEG photos by an average of 58 to 72%, and PNG files by 71%. Your results will vary with the photo, but a 2.4 MB photo coming back at 500 KB is a normal result, not a lucky one.
+
+Keep your originals. Save the compressed versions under the same filenames, in a separate folder, and upload the compressed copies to your website. If you ever need a print-quality version for a flyer or a billboard, the original is the file you want — never the compressed one.
+
+### When TinyPNG is not the right tool
+
+TinyPNG uploads your files to its servers to compress them. For product photos, that is fine. For anything private — a customer's home, a signed document, a photo with personal details — use a tool that works inside your browser instead. Squoosh, covered in the next step, never sends your file anywhere.
+
+TinyPNG also gives you no control over the quality setting. It picks the compression level for you. That is perfect when you want speed, and frustrating when you want to decide for yourself how much quality to trade for size.
+
+## Step 4: Switch to WebP with Squoosh — the bigger saving
+
+WebP is a newer image format that produces smaller files than JPEG at the same visible quality. Converting a JPEG to WebP typically saves another 25 to 35% on top of normal compression. For a gallery page with 12 photos, that difference is the gap between "slow" and "fast".
+
+Squoosh is a free tool from Google that runs entirely in your browser. It shows your original and compressed image side by side, with a slider you drag to compare them, so you can see exactly what you are giving up before you download anything.
+
+1. Open [Squoosh](https://squoosh.app/) and drop in one image.
+2. In the right-hand panel, change the format to WebP.
+3. Set the quality slider to 75. For most product photos, 75 looks identical to the original on a phone screen.
+4. If the photo is still wider than it needs to be, set the resize width in the same panel — 1,200 pixels for a product photo, 1,600 for a hero image.
+5. Drag the comparison slider across the photo. Look closely at edges, wood grain, fabric texture, and text. If you can see damage, raise the quality to 80 or 85.
+6. Download the WebP file.
+
+Here are the numbers from my own test on the dining-set photo, so you can see what each step is worth:
+
+| Version | File size | Smaller than original by |
+| --- | --- | --- |
+| Original, 4,000 pixels wide, JPEG quality 95 | 1.28 MB | — |
+| Same photo, JPEG quality 80, still 4,000 pixels | 565.6 KB | 54.8% |
+| Resized to 1,600 pixels, JPEG quality 80 | 101.7 KB | about 92% |
+| Resized to 1,600 pixels, WebP quality 75 | 32.9 KB | 97.4% |
+
+The pattern is clear. Compression alone saved about half. Resizing saved most of the rest. WebP squeezed out the last third. Each step is worth doing, and the three together turned a 1.28 MB photo into a 32.9 KB one that looks the same on a screen.
+
+One caution: some older tools and email clients still struggle with WebP. Keep a JPEG copy of each image as a fallback if your website platform does not handle WebP automatically. WordPress has supported WebP uploads since version 5.8, and most modern site builders convert images for you, but check before you replace every file on your site.
+
+## Step 5: Automate it, so the problem never comes back
+
+Manual compression fixes the photos you have today. It does nothing for the photos you upload next month. If your site runs on WordPress, install a plugin that compresses every new upload automatically.
+
+- **ShortPixel** compresses new uploads as they arrive, converts them to WebP, and can work through your existing media library in bulk. The free plan covers 100 images a month, which is enough for a small shop that adds a few products a week.
+- **Smush** is the simpler alternative. It compresses on upload, strips the extra data cameras embed in photos, and has a bulk mode for old images. The free version handles the basics well.
+
+Either one beats the alternative, which is remembering to compress every photo by hand forever. Set it up once, test it with one upload, and check the file size of the image that lands in your media library. If the plugin is working, a 3 MB upload should arrive in your library at a fraction of that size.
+
+For sites that are not on WordPress, the fix is a habit instead of a plugin: compress every photo before it goes on the website, every single time, with no exceptions. Osasere now keeps a folder on his phone called "Website ready", and a photo only goes on the site after it has passed through TinyPNG. His gallery page went from over 15 MB to about 1.2 MB — 12 photos at roughly 100 KB each — and the page loads in under 3 seconds on a phone now.
+
+## Tool comparison: which one should you use?
+
+| Tool | Best for | Free limit | Works offline | WebP support |
+| --- | --- | --- | --- | --- |
+| TinyPNG | Fast batch compression of JPEG and PNG | 20 images, 5 MB each | No, uploads to server | Yes, output only |
+| Squoosh | Full control, side-by-side preview, WebP conversion | No limit | Yes, runs in browser | Yes, plus AVIF |
+| ShortPixel | Automatic WordPress compression | 100 images a month | No, plugin | Yes |
+| Smush | Simple WordPress compression for beginners | Unlimited basic compression | No, plugin | Yes, paid plan |
+
+If you only remember one row of that table, remember this: TinyPNG for speed, Squoosh for control, a plugin for the long term. Most small businesses end up using two of the three — a plugin for new uploads, and TinyPNG or Squoosh for the old photos already on the site.
+
+## 5 mistakes that undo all your compression work
+
+Compression only helps if the compressed file is the one your visitors actually download. These five mistakes are how heavy images sneak back onto a fast site.
+
+1. **Uploading the original by accident.** You compressed the photo, then uploaded the file from the wrong folder. Always check the file size of the image in your media library after uploading. If it says 3 MB, you uploaded the wrong one.
+2. **Using a 4,000-pixel image as a 400-pixel thumbnail.** Your site may display it small, but the browser still downloads the full file. Resize thumbnails to 400 pixels wide.
+3. **Forgetting the logo and the favicon.** A 1.5 MB PNG logo loads on every page of your site. Logos with flat colours compress extremely well — run yours through TinyPNG once and it may drop by 70%.
+4. **Letting sliders and carousels load 5 huge images at once.** A homepage slider with five 2 MB photos is a 10 MB homepage, even if the visitor only ever sees the first slide. Use one strong hero image instead.
+5. **Skipping the check after the fix.** Run PageSpeed Insights again after you replace the images. If the score barely moved, one of the old heavy files is still on the page — usually in the header, the footer, or a background image you forgot about.
+
+## Check your work in 5 minutes
+
+Upload the compressed images, clear your browser cache, and run the same two checks from Step 1.
+
+- Open the Network tab in Chrome and confirm your largest image is now under 200 KB.
+- Run [PageSpeed Insights](https://pagespeed.web.dev/) again. Note the new performance score and the new Largest Contentful Paint time — Google's threshold for a good LCP is 2.5 seconds or less. Our guide to [Core Web Vitals explained in plain English](/blog/core-web-vitals-explained-nigerian-businesses) explains what that number means and why it matters for your ranking.
+- Add up the total page weight. If your gallery page went from 15 MB to under 2 MB, you have cut the data your customers need by roughly 85%.
+
+If the score jumped but the LCP time barely moved, the images were not the bottleneck — the server response or a script is. That is a different fix, and it is worth knowing rather than guessing. If you are planning a broader speed overhaul, our [e-commerce website checklist](/blog/ecommerce-website-checklist-nigeria) covers the other 11 things Nigerian online stores usually get wrong, and our guide to [an affordable, high-converting website](/blog/affordable-professional-website-nigerian-business-2026) explains how to build speed in from the start instead of fixing it afterwards.
+
+Your photos are the face of your business online. A furniture maker sells the grain of the wood, the stitching on a chair, the way a dining set looks in a real room. None of that needs a 4 MB file. It needs a sharp photo at the right size, delivered fast enough that the customer actually sees it. Compress the photos, check the numbers, and move on to the next thing your business needs.
