@@ -21,7 +21,7 @@ const BlogInsights = () => {
         new Date(b.updatedDate || b.publishDate) -
         new Date(a.updatedDate || a.publishDate)
     )
-    .slice(0, 6);
+    .slice(0, 15);
 
   return (
     <section
