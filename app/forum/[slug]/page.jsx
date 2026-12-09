@@ -1,12 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getForumTopic, initials } from "../../../lib/forum";
+import { getForumTopic, getForumTopics, initials } from "../../../lib/forum";
 import { isSupabaseConfigured } from "../../../lib/supabase/client";
 import { getSessionUser } from "../../../lib/supabase/server";
 import { SITE_URL } from "../../../lib/site";
 import ForumMarkdown from "../Markdown";
 import ReplyForm from "./ReplyForm";
 import SolutionButton from "./SolutionButton";
+
+// Pre-render every topic known at build time (seed Markdown, or Supabase
+// rows when configured). dynamicParams stays true (the default) so topics
+// posted after the build still render on demand.
+export async function generateStaticParams() {
+  const topics = await getForumTopics();
+  return topics.map((t) => ({ slug: t.slug }));
+}
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
