@@ -10,6 +10,8 @@ import RelatedPosts from "../../../components/blog/RelatedPosts";
 import SocialShare from "../../../components/blog/SocialShare";
 import NewsletterSignup from "../../../components/blog/NewsletterSignup";
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return getAllPostSlugs();
 }
