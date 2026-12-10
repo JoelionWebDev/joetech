@@ -1,0 +1,8 @@
+# Local dev vars for the Cloudflare adapter (copy to .dev.vars and fill in real values)
+# .dev.vars is gitignored — never commit real values.
+# These are the same four vars the site already uses on Netlify.
+NEXTJS_ENV=
+GROQ_API_KEY=
+RESEND_API_KEY=
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
