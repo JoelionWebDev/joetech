@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "build": "next build",
+    "prebuild": "node scripts/build-blog-index.js",
+    "postinstall": "node scripts/build-blog-index.js",
     "dev": "next dev --turbopack",
     "start": "next start",
     "lint": "eslint .",
