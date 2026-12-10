@@ -20,5 +20,13 @@
 		// Enable image optimization
 		// see https://opennext.js.org/cloudflare/howtos/image
 		"binding": "IMAGES"
-	}
+	},
+	"r2_buckets": [
+		{
+			// Incremental cache for prerendered pages (see open-next.config.ts).
+			// Binding name is fixed by the adapter: NEXT_INC_CACHE_R2_BUCKET.
+			"binding": "NEXT_INC_CACHE_R2_BUCKET",
+			"bucket_name": "joetech-cache"
+		}
+	]
 }
