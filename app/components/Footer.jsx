@@ -10,6 +10,7 @@ const quickLinks = [
   { name: "Blog", href: "/blog", ariaLabel: "Read our latest insights and articles" },
   { name: "Forum", href: "/forum", ariaLabel: "Ask tech questions and show your builds in the Joetech forum" },
   { name: "Contact", href: "/contact", ariaLabel: "Get in touch with Joetech team" },
+  { name: "Shop", href: "https://selar.com/m/joel-igono1", ariaLabel: "Shop Joetech digital products on Selar" },
 ];
 
 const socialLinks = [
