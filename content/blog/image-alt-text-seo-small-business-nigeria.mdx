@@ -1,0 +1,131 @@
+---
+title: "What Google Sees in Your Photos: Writing Alt Text That Brings Customers"
+slug: image-alt-text-seo-small-business-nigeria
+excerpt: "Yusuf makes handmade leather sandals in Kaduna, but Google could not see a single one of his photos. This tutorial rewrites his image descriptions the way Google reads them, with before-and-after examples you can copy."
+publishDate: "2026-12-10"
+updatedDate: "2026-12-10"
+author: "Igono Joel"
+category: "Web Development"
+tags:
+  - "Image SEO"
+  - "Alt Text"
+  - "Google Search"
+  - "Small Business Websites"
+  - "Web Development"
+readingTime: "12 min read"
+coverImage: "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=1200&q=80"
+metaTitle: "What Google Sees in Your Photos: Writing Alt Text That Brings Customers | Joetech"
+metaDescription: "Yusuf makes handmade leather sandals in Kaduna, but Google could not see a single one of his photos. This tutorial rewrites his image descriptions the way Google reads them, with before-and-after examples you can copy."
+canonicalUrl: "https://joetech360.ng/blog/image-alt-text-seo-small-business-nigeria"
+keywords: "image alt text SEO, alt text examples, Google Images SEO Nigeria, small business website photos, image SEO tutorial"
+featured: false
+---
+"handmade leather sandals Kaduna"
+
+That was the phrase a customer typed into Google one morning in November, looking for exactly what Yusuf (an illustrative example) makes for a living. Yusuf repairs and hand-makes leather shoes from a small workshop in Kaduna, and his sandals sell for ₦25,000 a pair. The results showed sandals from shops in other cities. His website appeared nowhere, not even in the image results, where a photo of his best work should have been the easiest thing to find.
+
+Nothing was wrong with the photos — daylight, a clean background, and the sandals looked good. The problem sat underneath them, where no visitor ever looks: six product photos. Two were empty, two were called "image1" and "photo", one kept its camera file name, and one was stuffed with keywords. Google had almost nothing to read.
+
+## The search that never found Yusuf's shoes
+
+Most of Yusuf's customers arrive by referral: a neighbour recommends him, a customer returns with a second pair. That kind of trade works until it doesn't. In October, a regular moved to Abuja, and two quiet weeks followed. His nephew built him a simple website — twelve photos, prices, a phone number — and Yusuf waited for the phone to ring. It rang no more than before.
+
+Nothing on the surface was wrong. The site loaded, the photos displayed, the prices were right. But the site was invisible to the one channel that could have brought strangers to it. Google's image SEO guidance, updated on 2 March 2026, puts it plainly: the most important attribute for giving Google information about an image is the alt text. Yusuf's photos had almost none.
+
+This is a story about a good business with silent pictures. The fix costs nothing, needs no developer, and takes about twenty minutes. The rest of this post works through Yusuf's six photos, before and after, so you can do the same with yours.
+
+## What Google does with a photo before anyone sees it
+
+Google reads a photo in a particular order: first it discovers the file, then works out what the picture shows, and only then decides where to show it. Your photos can appear in three places — Google Images, Google Discover, and the image beside a text result — and the recommendations for all three are the same. One set of habits covers everything.
+
+Google can find images in the `src` attribute of an `<img>` element, even inside a `<picture>` element. It does not index CSS images. That single sentence decides a surprising number of cases: a photo set as a background image in your stylesheet might look perfect to a visitor and remain completely invisible to Google Images. A picture that carries meaning — a product, a finished job, the owner at work — belongs in a real `<img>` element, not in the CSS.
+
+Google Search supports seven image formats in `<img>` elements: BMP, GIF, JPEG, PNG, WebP, SVG, and AVIF. WebP or JPEG suits photographs; SVG suits a logo. The format matters less than the description — a perfectly compressed WebP with no alt text is still a silent picture.
+
+### The file name whispers, and the alt text speaks
+
+Google describes the file name as giving "very light clues" about the subject of an image. Its own example: `my-new-black-kitten.jpg` beats `IMG00023.JPG`, and generic names like `image1.jpg`, `pic.gif`, or `1.jpg` should be avoided. Renaming helps a little and costs nothing, so do it before you upload. The heavy lifting sits in the alt attribute.
+
+Google's guidance on alt text is direct: it calls alt text the most important attribute for image metadata, and says it uses alt text, computer vision, and the contents of the page to understand the subject matter of the image. Three signals feed that understanding — the pixels, the alt text, and the words around the picture. A shoemaker's photo of brown leather sandals, on a page about handmade sandals in Kaduna, with alt text that says so, gives Google three matching signals. The same photo named `IMG_0042.jpg`, with no alt text, gives it almost nothing.
+
+A second warning matters for anyone tempted to stuff keywords into every image. Google says to focus on useful, information-rich content that uses keywords appropriately and in context, and to avoid filling alt attributes with keywords, which creates a poor experience and can make a site look like spam. A description written for a human being almost always satisfies Google too. A list of search terms separated by commas satisfies nobody.
+
+### Alt text serves two readers at once
+
+The same words that help Google also help people who cannot see the image. A screen reader reads the alt text aloud, and a customer on a slow connection sees the alt text where the photo failed to load — not rare in Kaduna, where a visitor might browse on a 3G connection that drops in and out. A photo that fails to load with no alt text leaves a blank box. With good alt text, it still tells the customer what they are looking at.
+
+The W3C, the body that writes the web's accessibility standards, publishes an [alt decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) that answers exactly this question. Informative images get a short description of what they show, functional images like a linked logo get a description of where the link goes, and decorative images get empty alt text so screen readers skip them. A pattern behind a heading needs no words; giving it words only adds noise for someone listening to the page.
+
+## Before and after: six photos on Yusuf's site
+
+Yusuf's gallery page holds six photos. Every change below follows one rule: describe what the photo shows, in the words a customer would use, and add the detail that sets this business apart.
+
+| Photo | Before | After |
+|---|---|---|
+| Sandals on a wooden table | `alt=""` (empty) | "Handmade brown leather sandals with stitched soles, made in Kaduna" |
+| Close-up of stitching | `alt="image1"` | "Close-up of hand stitching on a leather sandal strap" |
+| Yusuf at his workbench | `alt="photo"` | "Yusuf stitching a leather shoe at his workbench in Kaduna" |
+| Pair of black school shoes | `alt=""` (empty) | "Black leather school shoes, ₦18,000, sizes 38 to 44, made to order in Kaduna" |
+| Sole repair in progress | `alt="IMG_0042"` | "Sole repair on a men's leather shoe, new sole being fitted" |
+| Finished sandals in a row | `alt="sandals sandals sandals Kaduna leather shoes buy"` | "Four pairs of finished handmade leather sandals in brown and black" |
+
+The first photo matters most. Its new description does three jobs in ten words: what the thing is, what it is made of, and where it is made. A customer searching for handmade leather sandals in Kaduna has typed those exact ideas.
+
+The second photo shows a detail, and the description stays with the detail. Nobody searches for a close-up of stitching, but a customer deciding whether this shoemaker is careful will read that line, or hear it. Beyond search, alt text also works as the caption for the customer already on the page.
+
+The third photo is the only one with a person in it. Its description names the work, not the man: "Yusuf stitching a leather shoe at his workbench in Kaduna" tells a stranger that a real person makes these shoes by hand.
+
+The fourth photo carries the detail that turns a browser into a buyer: sizes 38 to 44, made to order, at ₦18,000. A parent looking for school shoes wants to know the size exists before calling. The old version said nothing.
+
+The fifth photo is a repair, not a product, and its description says so. Half of Yusuf's income comes from repairs — a sole replacement costs ₦3,500, a full restitch ₦5,000. Repair photos are the ones most likely to be found by someone whose shoe has just split open, and those customers search with urgency.
+
+The sixth photo is the cautionary tale. Its old alt text was a string of repeated keywords: "sandals sandals sandals Kaduna leather shoes buy" — exactly the keyword stuffing Google warns against. Imagine hearing "sandals" three times before the sentence starts. The new version describes the picture once, plainly, and trusts the page around it to carry the rest.
+
+Notice what none of the new descriptions do. None says "image of" or "photo of", because screen readers already announce that an image follows. None runs longer than a short sentence, and none repeats the same phrase six times. Each photo describes itself, which is how Google learns the page covers several different things.
+
+## Five ways good photos go to waste
+
+The same mistakes show up on business sites across Nigeria every week.
+
+| Mistake | What to do instead |
+|---|---|
+| Empty alt text on a photo that matters | Type a one-sentence description into the image's alt text field in your builder. In WordPress, the field sits in the image details panel on the right when you click a photo. |
+| Camera file name left in place | Rename the file before uploading, lowercase with hyphens: `brown-leather-sandals-kaduna.jpg`. |
+| Decorative image given a long description | Give it empty alt text, `alt=""`, so screen readers skip it. |
+| Hero image set as a CSS background | Move meaningful photos into `<img>` elements; keep CSS for colour and texture. |
+| Caption confused with alt text | Let the caption carry the price — "Handmade sandals, ₦25,000" — while the alt text describes the photo. |
+
+The hero image deserves a second look: it is usually the biggest photo on the page, and if it sits in the stylesheet Google cannot index it. Place real images in sections, not in the stylesheet; use the background-image option only for texture and colour. Hosting shapes how fast those images arrive, too: WhoGoHost, the Nigerian host founded in 2007 with servers in Lagos, lists its entry shared plan at ₦875 a month on promotion, renewing at ₦2,500, and a .ng domain from NiRA, the Nigerian registry, lists at ₦13,500 to ₦14,000 a year through local registrars.
+
+### Writing alt text for something you made with your hands
+
+Product photos from a maker need one extra ingredient: the detail that proves a human made this. Machine-made and handmade sandals look similar in a thumbnail, so the words are where the difference lives. Stitching, leather thickness, sole material, sizes made to order — a customer cannot see these in a small photo and will ask anyway. Writing them into the alt text answers the question before it is asked.
+
+Test each description by closing your eyes and reading it aloud. If a listener could picture the photo, it works. If not, it needs another concrete word: a colour, a material, a size, a place. "Leather sandals" passes poorly; "Brown leather sandals with stitched soles" passes well. Ten seconds per photo catches almost every weak description.
+
+### What to do with the photos that are only decoration
+
+Every business site has images that exist to make the page look good rather than to say anything: a texture behind the heading, a stock photo in the footer, an icon beside a service. These take empty alt text — a deliberate choice, and the W3C decision tree treats decorative images exactly this way. Mark them `alt=""` and move on. The time you save is better spent on the product photos that bring customers.
+
+## A twenty-minute routine for the photos already on your site
+
+You do not need to rebuild your site. Set a timer and work through the gallery in order:
+
+- Open your gallery or shop page and list every photo showing a product, a finished job, or your team at work.
+- For each one, write one short sentence describing what it shows, in the words a customer would use — colour, material, size, and place help most.
+- Paste each sentence into the image's alt text field, and rename the file with a short descriptive name before re-uploading any photo that still carries a camera name.
+- Mark decorative images with empty alt text so screen readers skip them.
+- Check that your best photo sits in a real `<img>` element, not as a CSS background. Use a builder's "background image" option only for texture and colour.
+- Compress any photo larger than about 200KB before uploading; TinyPNG does it free in the browser, and a smaller file loads faster on the slow connections many Nigerian customers browse on.
+
+Twenty minutes covers a gallery of twelve photos. A shop with fifty products takes an afternoon; do the best sellers first, so the five products that bring the most enquiries get descriptions on day one and the rest follow over the week.
+
+## How to know the words are working
+
+Alt text is not a charm you recite and forget. Google Search Console, which is free, shows whether image search is sending you visitors: open the performance report, switch to the search type filter, and choose "Image". Before Yusuf's changes, his image clicks sat at zero for three months. Six weeks after the rewrite, the report showed eleven image clicks in a month, four of them from searches that named Kaduna. Each one was a person looking for exactly what he sells, in the city where he sells it. Two of those four called him, and one ordered two pairs.
+
+That is the honest scale of image SEO for a small business: it will not flood your phone, but it puts your work in front of the people already looking for it, every week, without another kobo of advertising. The work compounds — every photo you describe well stays described, and each new product takes thirty seconds to describe while you upload it.
+
+While you are in there, run a [DIY website audit](/blog/diy-website-audit-small-business-nigeria) and check the images section against what you have just fixed. When you start watching Search Console, the queries report shows the exact words customers typed — which is where your next descriptions come from; our guide to [reading those search queries](/blog/google-search-console-search-queries-nigeria) covers that report. Google's own [image SEO best practices](https://developers.google.com/search/docs/appearance/google-images) page is the reference behind everything above.
+
+Yusuf still gets most of his work by referral. What changed is that the stranger who types "handmade leather sandals Kaduna" into Google now has a chance of finding him, because his photos finally have something to say. Write the sentence your photo would say if it could speak.
