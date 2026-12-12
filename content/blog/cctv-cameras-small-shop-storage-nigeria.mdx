@@ -1,0 +1,108 @@
+---
+title: "Four Cameras, Seven Days of Footage: CCTV for a Small Shop"
+slug: cctv-cameras-small-shop-storage-nigeria
+excerpt: "Four 2-megapixel cameras recording around the clock at 2 megabits per second each write about 86 gigabytes a day, so seven days of footage needs roughly 605 gigabytes before headroom. That single calculation decides the recorder, the hard drive and half the arguments in a small-shop CCTV quote."
+publishDate: "2026-12-12"
+updatedDate: "2026-12-12"
+author: "Igono Joel"
+category: "Business Operations"
+tags: ["CCTV small shop Nigeria", "DVR vs NVR", "CCTV hard drive size calculation", "Hikvision Dahua Nigeria", "shop security Abeokuta"]
+readingTime: "14 min read"
+coverImage: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200&q=80"
+metaTitle: "Four Cameras, Seven Days of Footage: CCTV for a Small Shop | Joetech"
+metaDescription: "Four 2-megapixel cameras recording around the clock at 2 megabits per second each write about 86 gigabytes a day, so seven days of footage needs roughly 605 gigabytes before headroom. That single calculation decides the recorder, the hard drive and half the arguments in a small-shop CCTV quote."
+canonicalUrl: "https://joetech360.ng/blog/cctv-cameras-small-shop-storage-nigeria"
+keywords: "CCTV for small shop Nigeria, DVR vs NVR difference, CCTV storage calculation GB per day, 4 camera CCTV price Nigeria, surveillance hard drive size"
+featured: false
+---
+
+Four cameras recording all day and all night at 2 megabits per second each write about 86 gigabytes of video every day. Seven days of that footage is roughly 605 gigabytes. Fourteen days is about 1.2 terabytes, and thirty days is close to 2.6 terabytes. Those three numbers, worked out on the back of a receipt in an illustrative electronics shop in Abeokuta, settled a question that had been argued in circles for a week: how big a hard drive the shop actually needed, and why the cheapest four-camera kit on the shelf, bundled with a small drive, would quietly overwrite the very footage the owner wanted to keep.
+
+Funmi, the illustrative retailer-installer in this post, sells and fits CCTV for small shops around Abeokuta. Her recurring problem is not cameras. It is expectations set by kit boxes that shout the camera count and whisper the storage. A shopkeeper who discovers a stock shortage on Monday, from a theft the previous Wednesday, needs footage that still exists five days later. A recorder that overwrites after three days has failed at its only job, however sharp the pictures were. Retention, the number of days kept before overwriting, is therefore the first specification to fix, before brand, before resolution, before price.
+
+Every person and price below is illustrative. The storage arithmetic is exact, and the method is the same one set out in [this CCTV storage calculation guide](https://dhi-tech.com/resources/how-to-calculate-cctv-storage/): multiply each camera's bitrate by the seconds recorded and the days kept, then add the cameras together.
+
+## Start with the days, not the cameras
+
+Retention is a business decision disguised as a technical one. Ask how long an incident can hide before somebody notices. Cash discrepancies surface at the next cash-up, usually within a day. A missing carton in the store room might surface at the weekly count. A pattern of small thefts by one person might take a month of suspicion before anyone thinks to review footage. Seven days covers the cash and the weekly count. Fourteen days covers a fortnight's stock cycle and a staff rota. Thirty days is the comfortable standard for shops that can afford the drive, and it triples or quadruples the storage of a seven-day system, because capacity grows in direct proportion to days kept.
+
+Funmi's illustrative default for a small shop is fourteen days, with seven as the floor and thirty quoted as an upgrade. The reason for resisting seven as the default is the discovery lag: the day footage is needed is rarely the day after the incident. Whatever period is chosen, it should be written into the quote, because "the system records" is not a specification. "Four cameras, continuous recording, fourteen days retained before overwrite" is.
+
+### The one formula worth memorising
+
+Storage in gigabytes per day equals total bitrate in megabits per second multiplied by 10.8, for continuous recording. The 10.8 comes from first principles: one megabit per second is an eighth of a megabyte per second, times 86,400 seconds in a day, divided by 1,000 to reach gigabytes. So a single camera at 1 Mbps fills 10.8 GB a day; at 2 Mbps it fills 21.6 GB; at 4 Mbps, 43.2 GB. Multiply by the number of cameras and the retention days, add headroom of about 10 percent for filesystem overhead and busy scenes, and the drive size falls out.
+
+Bitrate is where resolution and compression enter. A 2-megapixel (1080p) camera using H.265 compression typically records around 1.5 to 2 Mbps at normal frame rates, while the older H.264 codec needs roughly double for similar quality, around 3 to 4 Mbps. Hikvision's recommended setting for a 2MP H.265 stream at 30 frames per second is 2,048 kilobits per second, with a suggestion to allow 20 to 30 percent more for complex, busy scenes. A shop entrance with constant movement, changing light and passing traffic is a complex scene. A store room door is not. That is why two honest installers can size the same shop differently, and why the bitrate assumption belongs in the quote beside the retention days.
+
+## The Abeokuta shop, calculated three ways
+
+Funmi's illustrative customer runs a provisions and household-goods shop: entrance, till counter, two aisles and a small store room. Four cameras cover the door, the till, the main aisle and the store room entrance. The table below sizes the hard drive for that shop under three recording choices, all at 2MP.
+
+| Recording choice (illustrative) | Bitrate per camera | 4 cameras per day | 7 days | 14 days | 30 days | Drive to buy for 14 days |
+| --- | --- | --- | --- | --- | --- | --- |
+| H.265, continuous | 2 Mbps | 86.4 GB | 605 GB | 1.21 TB | 2.59 TB | 2 TB |
+| H.264, continuous | 4 Mbps | 172.8 GB | 1.21 TB | 2.42 TB | 5.18 TB | 3 TB |
+| H.265, motion-triggered at 40 percent duty | 2 Mbps while recording | 34.6 GB average | 242 GB | 484 GB | 1.04 TB | 1 TB |
+
+Read the first row slowly, because it is the recommended build. Four H.265 cameras write 86.4 GB a day. A 1 TB drive, which shows roughly 930 GB of usable space once formatted, holds about ten to eleven days before overwriting, not the fourteen the owner asked for. A 2 TB drive holds the fourteen days with room to spare, and stretches toward three weeks if the scenes are quieter than assumed. For thirty days, the same shop needs a 3 TB or 4 TB drive. The price step between drive sizes is usually far smaller than the price of the cameras and installation, which makes storage the worst place in the whole system to save money.
+
+The third row deserves its warning label. Motion-triggered recording can cut storage by half or more, and recorders from Hikvision and Dahua both offer motion and human-detection modes that reduce false triggers. The risk is a missed or clipped event: a slow-moving hand at a shelf edge, a person standing still for minutes, a camera whose detection zone was drawn too tightly. Funmi's illustrative compromise for small shops is continuous recording on the till and entrance cameras, where incidents concentrate, and motion recording with a pre-event buffer on the store room camera. The quote then states the mixed assumption plainly, so nobody discovers the compromise after an incident.
+
+## DVR or NVR: the two families on the shelf
+
+Small-shop CCTV in Nigeria comes in two families, and the recorder name tells you which. A DVR (digital video recorder) works with analogue-format cameras, typically HD-over-coax types sold as HDTVI, AHD or CVI, connected by coaxial cable with separate power. An NVR (network video recorder) works with IP cameras connected by network cable, and many NVRs supply power over that same cable through PoE (power over Ethernet), so one cable run per camera carries both picture and power.
+
+| Question | DVR with analogue HD cameras | NVR with IP cameras |
+| --- | --- | --- |
+| Cable per camera | Coax for video, separate power cable or twin cable | Single network cable, power included on PoE models |
+| Typical resolution at small-shop prices | 2MP common, higher available | 2MP to 4MP common, higher available |
+| Illustrative camera price | ₦28,000 to ₦45,000 | ₦45,000 to ₦80,000 |
+| Illustrative 4-channel recorder | ₦55,000 to ₦95,000 | ₦85,000 to ₦150,000 |
+| Expanding later | Limited to recorder channels and coax runs | Easier to add cameras and longer runs with switches |
+| Smart features | Basic motion on cheap models, human detection on better ones | Human/vehicle detection, line crossing more widely available |
+| Best fit | Tightest budget, short cable runs, replacing an old analogue system | New installation, cleaner cabling, room to grow |
+
+Prices in the table are illustrative Abeokuta retail ranges, not quotations. Both families are dominated on Nigerian shelves by Hikvision and Dahua equipment, sold through electronics markets and specialist dealers; Sixodo, for example, sells and installs Hikvision and Dahua systems from Alaba International Market, and Kara Nigeria lists Hikvision recorders and cameras for nationwide delivery. Whichever family is chosen, three recorder specifications decide whether the system ages well: the maximum drive size and number of drive bays, H.265 compression support, and the number of channels beyond today's camera count. A 4-channel recorder for a 4-camera shop leaves nowhere to grow; an 8-channel recorder costs modestly more and turns the fifth camera, when the shop extends, into a small purchase instead of a new system.
+
+The hard drive itself should be a surveillance-rated model, built for continuous writing: Western Digital's Purple range and Seagate's SkyHawk range are the names installers reach for. A desktop drive pulled from a dead computer may work for months and then fail under the one workload it was never designed for, usually discovered on the day footage is requested. The drive's health screen in the recorder menu is worth checking at every stocktake.
+
+### Camera types for four specific corners
+
+Camera shape follows the corner it watches. A bullet camera, the cylindrical type, suits the entrance and any outdoor or semi-outdoor position, with a longer lens option for faces at the door. A dome or turret camera suits ceilings over the till and aisles, where a wide view matters more than distance and a discreet housing keeps customers comfortable. Lens focal length sets the field of view: 2.8mm sees wide and close, good for a small shop floor; 4mm narrows the view and keeps faces recognisable a few metres further away; 6mm reaches down a long aisle or across a forecourt. The entrance camera is the identification camera, mounted to catch faces at head height rather than the tops of heads from a high corner, because a perfect recording of a cap brim identifies nobody.
+
+Night performance matters in proportion to what the shop fears. Infrared night vision is standard and turns the picture monochrome after dark. Colour-at-night models, sold by Hikvision under its ColorVu line and by Dahua under similar full-colour branding, keep colour information under low light, which helps describe clothing and vehicles. They cost more per camera, so Funmi's illustrative pattern is colour-at-night at the entrance, standard infrared inside, where a light left on or an inverter-backed bulb does the work cheaply.
+
+## Power: the specification nobody quotes
+
+A CCTV system that dies with every power cut records the shop only when nothing is happening. The load is modest, which is the good news. An illustrative four-camera IP system might draw about 6 watts per camera with infrared on, 24 watts in total, plus 15 to 25 watts for the NVR and its drive: roughly 40 to 50 watts altogether. Keeping that alive for four hours needs about 160 to 200 watt-hours of usable battery, before inverter losses. A small UPS or an existing inverter system can carry it easily if the recorder is plugged into the backed-up circuit, which is a wiring decision to make during installation, not after the first outage.
+
+Surge protection belongs in the same conversation. Recorders and PoE ports die from voltage spikes that a ₦15,000 to ₦30,000 illustrative surge protector or a properly earthed installation might have absorbed. Outdoor camera cables should enter the building with drip loops and, on exposed runs, lightning protection, because a camera on a pole is an invitation to the sky. None of this appears in kit-box pricing, and all of it decides whether the system is alive in year two.
+
+## Viewing on the phone, and keeping strangers out
+
+Remote viewing through the manufacturer's app, Hik-Connect for Hikvision or DMSS for Dahua, is now the feature owners use daily: checking the shop from home, confirming a delivery, watching the till at closing time. It is also the feature that turns a recorder into an internet-facing device. Default passwords must be changed at installation, firmware kept reasonably current, and the recorder's account given a strong password that is not the shop's phone number. The wider habits in [cybersecurity for small businesses in Nigeria](/blog/cybersecurity-small-business-nigeria) apply directly: a camera system with a default password is a window left open into the shop, and footage of customers and staff is exactly what an intruder should never reach.
+
+## The law and the notice on the wall
+
+Footage of identifiable people is personal data under the Nigeria Data Protection Act 2023, and the Nigeria Data Protection Commission (NDPC) expects controllers, including small businesses, to have a lawful basis for recording, to be transparent about it, and to keep footage no longer than the purpose requires. Legal commentary such as [DLA Piper Africa's workplace surveillance analysis](https://www.dlapiperafrica.com/en/nigeria/insights/2025/workplace_surveillance_and_employee_rights) stresses lawfulness, necessity and proportionality: cameras for security and fraud prevention, coverage no wider than the risk justifies, and clear notice to staff. This post is general information, not legal advice, but the practical minimum for a small shop is short: a visible sign at the entrance stating that CCTV operates for security, staff told in writing where cameras are and why, no cameras in toilets or changing areas, access to playback limited to named people, and a retention period that is actually enforced by the overwrite setting rather than by good intentions.
+
+## What the illustrative Abeokuta build costs
+
+Funmi's illustrative fourteen-day IP build for the provisions shop prices out as follows. Four 2MP PoE cameras at ₦55,000 each come to ₦220,000. An 8-channel PoE NVR is ₦120,000. A 2 TB surveillance drive is ₦85,000. Cable, connectors, trunking and mounting hardware come to ₦45,000. Installation, configuration, phone-app setup and staff training take ₦80,000. The total is ₦550,000. The analogue DVR equivalent, with four cameras at ₦35,000, a 4-channel DVR at ₦70,000, the same 2 TB drive at ₦85,000, cable and power supplies at ₦40,000 and installation at ₦65,000, totals ₦400,000. The ₦150,000 gap buys cleaner cabling, better smart detection and room to expand; whether that is worth it depends on the shop, and either system, sized for fourteen days, beats a ₦300,000 kit that overwrites after three.
+
+Set against losses, the comparison sharpens. A shop losing an illustrative ₦25,000 a month to shrinkage that cameras deter or document recovers a ₦550,000 system in about twenty-two months on deterrence alone, faster if one incident is resolved with footage instead of argument. CCTV also supports the routines around it: the end-of-day cash-up in [how to do an end-of-day cash-up in your small shop](/blog/how-to-do-end-of-day-cash-up-small-shop-nigeria) goes better when a discrepancy can be checked against the till camera, and the shelf-level habits in [how to stop shoplifting in your small shop in Nigeria](/blog/how-to-stop-shoplifting-small-shop-nigeria) work harder when blind corners are covered.
+
+### Questions to ask any installer before paying
+
+- How many days will this system retain, at what resolution, frame rate and bitrate, with which drive?
+- Is recording continuous or motion-triggered, camera by camera?
+- Is the drive surveillance-rated, and what is its warranty?
+- How many spare channels does the recorder have, and what is the largest drive it accepts?
+- What happens during a power cut, and is surge protection included?
+- Who sets the passwords, and will they be handed over in writing at the end?
+- Where exactly will each camera point, and can faces be identified at the door?
+- What does the quote exclude: trunking, pole, UPS, internet router, training?
+
+An installer who answers those questions with numbers is selling a system. An installer who answers with brand names alone is selling boxes.
+
+The Abeokuta shop ended with four cameras, fourteen days, a 2 TB drive and a sign by the door, and the receipt-back calculation that started the argument is now taped inside the recorder cabinet. Eighty-six gigabytes a day is not a frightening number once it is written down. It only frightens when it is discovered later, on the Monday a carton is missing and the previous Wednesday has already been overwritten.
