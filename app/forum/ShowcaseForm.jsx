@@ -2,13 +2,18 @@
 
 import { useActionState, useState } from "react";
 import { postShowcaseAction } from "./actions";
+import { useSessionUser } from "./useSessionUser";
 
 /** "Show your build" form — shown to signed-in members on the forum page. */
-export default function ShowcaseForm({ signedIn }) {
+export default function ShowcaseForm() {
+  const { user, loading } = useSessionUser();
+  const signedIn = Boolean(user);
   const [state, formAction, pending] = useActionState(postShowcaseAction, {
     ok: false,
   });
   const [open, setOpen] = useState(false);
+
+  if (loading) return null;
 
   if (!signedIn) {
     return (
