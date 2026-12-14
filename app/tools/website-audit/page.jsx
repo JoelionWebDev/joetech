@@ -1,6 +1,9 @@
 import { ArrowRight, ChevronRight, Gauge } from "lucide-react";
 import WebsiteAuditTool from "./WebsiteAuditTool";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free Website Audit Tool for Nigerian Businesses | Joetech",
   description:
