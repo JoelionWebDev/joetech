@@ -149,7 +149,6 @@ const JoetechAboutPage = () => {
           name="description"
           content="Learn about Joetech's story, values, and expert team. We are a Lagos-based web development, branding, and digital marketing agency driving digital transformation."
         />
-        <link rel="canonical" href="https://joetech360.ng/about" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
