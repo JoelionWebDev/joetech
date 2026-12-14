@@ -2,15 +2,23 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getForumTopic, getForumTopics, initials } from "../../../lib/forum";
 import { isSupabaseConfigured } from "../../../lib/supabase/client";
-import { getSessionUser } from "../../../lib/supabase/server";
 import { SITE_URL } from "../../../lib/site";
 import ForumMarkdown from "../Markdown";
 import ReplyForm from "./ReplyForm";
 import SolutionButton from "./SolutionButton";
 
-// Pre-render every topic known at build time (seed Markdown, or Supabase
-// rows when configured). dynamicParams stays true (the default) so topics
-// posted after the build still render on demand.
+// Pre-render every topic known at build time: the 73 seed (starter)
+// topics from content/forum/ plus any Supabase rows. These are the
+// indexed /forum/<slug> URLs — they must serve as static assets, never
+// render on demand (on-demand renders + server auth checks were the
+// 213 Search Console 5xx errors on Cloudflare's free CPU limit).
+// dynamicParams = false (same as the blog): only prerendered topics
+// exist; unknown slugs get an instant static 404 instead of an
+// on-demand render. Trade-off: a topic posted by a member goes live
+// at the next deploy (twice daily) rather than instantly — revisit
+// when real member posting starts. Signed-in state is client-side.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const topics = await getForumTopics();
   return topics.map((t) => ({ slug: t.slug }));
@@ -53,13 +61,8 @@ export default async function TopicPage({ params }) {
 
   const { topic, replies } = found;
   const live = isSupabaseConfigured();
-  const { user, profile } = live
-    ? await getSessionUser()
-    : { user: null, profile: null };
-
-  const canMarkSolution =
-    Boolean(user) &&
-    (topic.author_id === user.id || profile?.role === "admin");
+  // No server auth check here: this page is static. ReplyForm and
+  // SolutionButton resolve who is signed in, in the browser.
   const solution = replies.find((r) => r.is_solution);
   const otherReplies = replies.filter((r) => !r.is_solution);
 
@@ -178,13 +181,12 @@ export default async function TopicPage({ params }) {
                       </span>
                     )}
                   </p>
-                  {canMarkSolution && (
-                    <SolutionButton
-                      topicId={topic.id}
-                      topicSlug={topic.slug}
-                      replyId={r.id}
-                    />
-                  )}
+                  <SolutionButton
+                    topicId={topic.id}
+                    topicSlug={topic.slug}
+                    replyId={r.id}
+                    topicAuthorId={topic.author_id}
+                  />
                 </div>
                 <div className="mt-3">
                   <ForumMarkdown>{r.body}</ForumMarkdown>
@@ -203,7 +205,6 @@ export default async function TopicPage({ params }) {
             <ReplyForm
               topicId={topic.id}
               topicSlug={topic.slug}
-              signedIn={Boolean(user)}
               live={live}
             />
           </div>

@@ -43,5 +43,9 @@ export const config = {
   // Supabase auth.getUser() on EVERY page (all 1,250+ blog posts
   // included), a major contributor to Cloudflare free-tier CPU
   // limit failures. Static/content pages need no session refresh.
-  matcher: ["/auth/:path*", "/forum/:path*", "/profile/:path*"],
+  // /forum topic/list pages are static and check sign-in in the
+  // browser; running auth.getUser() on them was burning Worker CPU
+  // and 500ing indexed forum URLs. Only the new-question page (and
+  // auth/profile) still needs the server session refresh.
+  matcher: ["/auth/:path*", "/forum/new", "/profile/:path*"],
 };
