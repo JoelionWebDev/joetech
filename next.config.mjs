@@ -24,7 +24,12 @@ const nextConfig = {
     return [
       {
         source: "/Freelance",
-        destination: "/freelance",
+        destination: "/blog/first-freelance-client",
+        permanent: true,
+      },
+      {
+        source: "/freelance",
+        destination: "/blog/first-freelance-client",
         permanent: true,
       },
       {
