@@ -1,6 +1,9 @@
 // app/testimonials/page.jsx
 import { TestimonialCard } from "./TestimonialCard";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 const testimonials = [
   {
     id: 1,
