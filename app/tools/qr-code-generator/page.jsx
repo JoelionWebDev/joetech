@@ -1,6 +1,9 @@
 import { ArrowRight, ChevronRight, QrCode } from "lucide-react";
 import QrGenerator from "./QrGenerator";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free QR Code Generator for Nigerian Businesses | Joetech",
   description:
