@@ -24,6 +24,9 @@ import StaggerGrid from "../../components/StaggerGrid";
 import FadeInSection from "../../components/FadeInSection";
 import OngoingProjects from "../components/OngoingProjects";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Our Services - Business Digital Branding: Websites, Graphics, Advertising & Apps | Joetech",
   description:
