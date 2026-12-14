@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Videos | Joetech",
   description:
