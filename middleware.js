@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 
 /**
- * Refreshes the Supabase auth session on every request so server
+ * Refreshes the Supabase auth session on auth/forum/profile
+ * requests so server
  * components always see the current user. No-ops entirely until
  * Supabase is configured (env vars set in Vercel).
  */
@@ -38,7 +39,9 @@ export async function middleware(request) {
 }
 
 export const config = {
-  matcher: [
-    "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|xml|txt|js)$).*)",
-  ],
+  // Only routes that actually read the session. Previously this ran
+  // Supabase auth.getUser() on EVERY page (all 1,250+ blog posts
+  // included), a major contributor to Cloudflare free-tier CPU
+  // limit failures. Static/content pages need no session refresh.
+  matcher: ["/auth/:path*", "/forum/:path*", "/profile/:path*"],
 };

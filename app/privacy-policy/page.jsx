@@ -2,6 +2,9 @@
 import Link from "next/link";
 import { PHONE_NUMBER, PHONE_TEL } from "../../lib/site";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Privacy Policy",
   description:

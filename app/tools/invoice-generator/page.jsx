@@ -2,6 +2,9 @@ import Link from "next/link";
 import { ArrowRight, Wrench } from "lucide-react";
 import InvoiceTool from "./InvoiceTool";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free Invoice, Receipt & Quotation Generator for Small Businesses | Joetech",
   description:

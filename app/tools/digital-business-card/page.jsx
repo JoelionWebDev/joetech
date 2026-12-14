@@ -1,6 +1,9 @@
 import BusinessCardTool from "./BusinessCardTool";
 import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free Digital Business Card Maker for Nigerian Businesses | Joetech",
   description:

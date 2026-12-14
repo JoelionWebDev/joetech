@@ -1,6 +1,9 @@
 import { ArrowRight, ChevronRight, Network } from "lucide-react";
 import SitemapGenerator from "./SitemapGenerator";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free Sitemap Generator for Nigerian Websites | Joetech",
   description:

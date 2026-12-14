@@ -1,3 +1,6 @@
+
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
 // app/blog/first-freelance-client/page.js
 // Next.js App Router — Pure React Server Component
 // ZERO external or internal anchor tags — as required

@@ -14,6 +14,9 @@ import {
   CheckCircle,
 } from "lucide-react";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Business Tools for Nigerian Businesses | Joetech",
   description:

@@ -1,6 +1,9 @@
 import { ArrowRight, ChevronRight, Link2Off } from "lucide-react";
 import BrokenLinkChecker from "./BrokenLinkChecker";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free Broken Link & 404 Checker | Joetech",
   description:
