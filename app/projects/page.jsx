@@ -375,7 +375,6 @@ export default function JoetechProjectsPage() {
           name="twitter:title"
           content="Joetech Portfolio — Digital Projects & Case Studies"
         />
-        <link rel="canonical" href="https://joetech360.ng/projects" />
 
         <script
           type="application/ld+json"
