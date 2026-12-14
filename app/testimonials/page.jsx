@@ -4,6 +4,19 @@ import { TestimonialCard } from "./TestimonialCard";
 // Prerendered at build time — no per-request Worker CPU.
 export const dynamic = "force-static";
 
+export const metadata = {
+  title: { absolute: "Client Testimonials — What Businesses Say About Joetech" },
+  description:
+    "Read what Nigerian businesses say about working with Joetech on websites, branding and digital marketing, from hotels and real estate to electrical services.",
+  alternates: { canonical: "https://joetech360.ng/testimonials" },
+  openGraph: {
+    title: "Client Testimonials — What Businesses Say About Joetech",
+    description:
+      "Real feedback from Joetech clients in hospitality, real estate and electrical services.",
+    url: "https://joetech360.ng/testimonials",
+  },
+};
+
 const testimonials = [
   {
     id: 1,
