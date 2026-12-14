@@ -12,6 +12,9 @@ import LearnTech from "./components/LearnTech";
 import OngoingProjects from "./components/OngoingProjects";
 import FadeInSection from "../components/FadeInSection";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 // Homepage title and description are kept short so Google shows them in
 // full in search results (title under 60 characters, description under 160).
 export const metadata = {
