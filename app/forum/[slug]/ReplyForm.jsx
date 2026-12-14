@@ -3,12 +3,16 @@
 import { useActionState } from "react";
 import Link from "next/link";
 import { postReplyAction } from "../actions";
+import { useSessionUser } from "../useSessionUser";
 
 /** Reply form under a question. Guests get a friendly sign-in prompt. */
-export default function ReplyForm({ topicId, topicSlug, signedIn, live }) {
+export default function ReplyForm({ topicId, topicSlug, live }) {
   const [state, formAction, pending] = useActionState(postReplyAction, {
     ok: false,
   });
+  // Topic pages are static; who is signed in is checked in the browser.
+  const { user, loading } = useSessionUser();
+  const signedIn = Boolean(user);
 
   if (!live) {
     return (
@@ -16,6 +20,29 @@ export default function ReplyForm({ topicId, topicSlug, signedIn, live }) {
         <strong>Replies open once sign-in is connected.</strong> The forum is
         in preview mode right now — you can read everything, and posting opens
         with accounts.
+      </div>
+    );
+  }
+
+  if (!topicId) {
+    // Starter (seed) discussion: no database row to reply to yet.
+    return (
+      <div className="rounded-2xl bg-white p-5 text-sm text-slate-700 ring-1 ring-slate-200">
+        <p>
+          This is a starter discussion.{" "}
+          <Link href="/forum/new" className="font-semibold text-blue-600 hover:underline">
+            Ask your own question
+          </Link>{" "}
+          and members can reply there.
+        </p>
+      </div>
+    );
+  }
+
+  if (loading) {
+    return (
+      <div className="rounded-2xl bg-white p-5 text-sm text-slate-500 ring-1 ring-slate-200">
+        Checking sign-in…
       </div>
     );
   }
