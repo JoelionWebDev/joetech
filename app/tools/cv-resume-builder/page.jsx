@@ -1,6 +1,9 @@
 import { ArrowRight, ChevronRight, FileText } from "lucide-react";
 import CvBuilder from "./CvBuilder";
 
+// Prerendered at build time — no per-request Worker CPU.
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Free CV & Resume Builder for Nigerian Job Seekers | Joetech",
   description:
