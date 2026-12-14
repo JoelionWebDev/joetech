@@ -11,6 +11,11 @@ import SocialShare from "../../../components/blog/SocialShare";
 import NewsletterSignup from "../../../components/blog/NewsletterSignup";
 
 
+// Every real post is prerendered; unknown slugs 404 instantly
+// instead of rendering on demand in the Worker (bot probes were
+// burning the free-tier CPU limit).
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return getAllPostSlugs();
 }
