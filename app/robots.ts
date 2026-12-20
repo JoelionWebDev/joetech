@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: "/api/",
+      disallow: ["/api/", "/blog?tag=", "/blog?search=", "/blog?category=", "/blog?page="],
     },
     sitemap: "https://joetech360.ng/sitemap.xml",
   };

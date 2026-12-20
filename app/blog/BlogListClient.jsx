@@ -9,6 +9,17 @@ import BlogListView from "./BlogListView";
 export default function BlogListClient({ initialPosts, featured, allCategories }) {
   const params = useSearchParams();
   const [allPosts, setAllPosts] = useState(initialPosts);
+  // Filtered variants (?tag=/?search=/?category=/?page=) must not be
+  // indexed — empty tag pages were discovered by Google (GSC 2026-12-20).
+  useEffect(() => {
+    const filtered = ["tag", "search", "category", "page"].some((k) => params.get(k));
+    if (!filtered) return;
+    const meta = document.createElement("meta");
+    meta.name = "robots";
+    meta.content = "noindex, follow";
+    document.head.appendChild(meta);
+    return () => meta.remove();
+  }, [params]);
   useEffect(() => {
     let cancelled = false;
     fetch("/blog-posts.json")
