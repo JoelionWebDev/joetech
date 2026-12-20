@@ -43,3 +43,16 @@
 /blog/how-to-price-website-nigeria /blog/website-pricing-nigeria-honest-breakdown 301
 /shops https://cute-pegasus-b5ab94.netlify.app/ 301
 /shops/* https://cute-pegasus-b5ab94.netlify.app/:splat 301
+
+# GSC zero-click 404s 2026-12-20: old slugs -> closest live posts
+/blog/will-china-ban-whatsapp-for-business-2026 /blog/how-to-avoid-whatsapp-business-ban-nigeria 301
+/blog/two-whatsapp-accounts-one-phone-nigeria /blog/two-whatsapp-accounts-on-one-phone 301
+/blog/where-to-look-for-cryptocurrency-jobs-2026 /blog 301
+/blog/hire-developer-or-use-no-code-2026 /blog/no-code-vs-custom-development 301
+/blog/how-much-does-a-website-cost-in-nigeria-2026 /blog/website-cost-nigeria-2026 301
+/blog/best-time-post-instagram-nigeria /blog/instagram-reach-dropped-winning-it-back-nigeria 301
+/blog/move-whatsapp-to-new-phone /blog/how-to-move-whatsapp-chats-new-phone-without-losing-anything 301
+/blog/stop-whatsapp-hackers-2026 /blog/how-to-protect-whatsapp-business-account-hack-nigeria 301
+/blog/whatsapp-business-vs-personal /blog/two-whatsapp-accounts-on-one-phone 301
+/blog/best-nigeria-telegram-groups /blog/how-to-use-telegram-for-business 301
+/forum/rank-lagos-business-google-maps /forum/rank-lagos-business-google-without-ads 301
