@@ -18,6 +18,7 @@ import SolutionButton from "./SolutionButton";
 // at the next deploy (twice daily) rather than instantly — revisit
 // when real member posting starts. Signed-in state is client-side.
 export const dynamicParams = false;
+export const dynamic = "force-static";
 
 export async function generateStaticParams() {
   const topics = await getForumTopics();
@@ -27,7 +28,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const found = await getForumTopic(slug);
-  if (!found) return { title: "Question not found — Joetech Forum" };
+  if (!found) return { title: "Question not found — Joetech Forum", robots: { index: false, follow: false } };
   return {
     title: `${found.topic.title} — Joetech Forum`,
     description: found.topic.body?.slice(0, 155) || "A question on the Joetech tech forum.",
