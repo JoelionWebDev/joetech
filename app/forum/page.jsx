@@ -28,7 +28,7 @@ export const metadata = {
     description:
       "Ask tech questions, get real answers, and show what you built.",
   },
-  robots: { index: true, follow: true, "max-image-preview": "large" },
+  robots: { index: false, follow: true },
 };
 
 function formatDate(d) {
