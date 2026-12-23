@@ -9,6 +9,7 @@ export const metadata = {
   description:
     "Read what Nigerian businesses say about working with Joetech on websites, branding and digital marketing, from hotels and real estate to electrical services.",
   alternates: { canonical: "https://joetech360.ng/testimonials" },
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Client Testimonials — What Businesses Say About Joetech",
     description:
