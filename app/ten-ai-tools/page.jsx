@@ -32,7 +32,7 @@ export const metadata = {
       "Boost your dev productivity with these 10 powerful free AI tools.",
   },
   robots: {
-    index: true,
+    index: false,
     follow: true,
     "max-snippet": -1,
     "max-image-preview": "large",

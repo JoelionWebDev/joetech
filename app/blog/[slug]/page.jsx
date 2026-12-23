@@ -4,7 +4,7 @@ import Image from "next/image";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeSlug from "rehype-slug";
-import { getAllPostSlugs, getPostBySlug, SITE_URL, canonicalFor, seoTitle, seoDescription } from "../../../lib/blog";
+import { getAllPostSlugs, getPostBySlug, SITE_URL, canonicalFor, seoTitle, seoDescription, isIndexablePost } from "../../../lib/blog";
 import TableOfContents from "../../../components/blog/TableOfContents";
 import RelatedPosts from "../../../components/blog/RelatedPosts";
 import SocialShare from "../../../components/blog/SocialShare";
@@ -56,7 +56,9 @@ export async function generateMetadata({ params }) {
       description,
       images: frontmatter.coverImage ? [frontmatter.coverImage] : [],
     },
-    robots: { index: true, follow: true, "max-image-preview": "large" },
+    robots: isIndexablePost({ slug, ...frontmatter })
+      ? { index: true, follow: true, "max-image-preview": "large" }
+      : { index: false, follow: true },
   };
 }
 
@@ -360,6 +362,18 @@ export default async function BlogPostPage({ params }) {
                   url={canonicalFor(frontmatter, slug)}
                 />
               </div>
+
+                            <aside className="mt-12 rounded-2xl border border-gray-200 bg-gray-50 p-6">
+                <h2 className="text-lg font-bold text-gray-900">About the author</h2>
+                <p className="mt-2 text-gray-700 leading-relaxed">
+                  Igono Joel is a web developer with 6+ years of experience and
+                  Founder of Joetech (joetech360.ng), a Lekki web, branding and
+                  digital marketing agency founded in February 2026. He is
+                  HubSpot Digital Marketing certified (December 2026). Read our{" "}
+                  <Link href="/editorial-policy" className="text-blue-600 hover:underline">editorial policy</Link>{" "}
+                  for how we research, price and correct our guides.
+                </p>
+              </aside>
 
               <NewsletterSignup />
 

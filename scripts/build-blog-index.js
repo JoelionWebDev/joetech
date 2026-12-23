@@ -42,6 +42,7 @@ const posts = files
       readTime: data.readTime || data.readingTime || "",
       coverImage: data.coverImage || "",
       featured: Boolean(data.featured),
+      noindex: data.noindex === true ? true : data.noindex === false ? false : undefined,
     };
   })
   .sort((a, b) => new Date(b.publishDate || b.date) - new Date(a.publishDate || a.date));
