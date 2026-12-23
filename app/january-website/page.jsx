@@ -7,12 +7,12 @@ export const dynamic = "force-static";
 export const metadata = {
   title: { absolute: "January Website ₦120,000 — One-Page Website + Google Profile + WhatsApp | Joetech" },
   description:
-    "Lagos business owners: one-page professional website, Google Business Profile setup and WhatsApp button for ₦120,000, with a FREE Christmas / New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
+    "Lagos business owners: one-page professional website, Google Business Profile setup and WhatsApp button for ₦120,000, with a FREE New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
   alternates: { canonical: "https://joetech360.ng/january-website" },
   openGraph: {
     title: "January Website ₦120,000 — Joetech",
     description:
-      "One-page website + Google Business Profile + WhatsApp button. FREE Christmas / New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
+      "One-page website + Google Business Profile + WhatsApp button. FREE New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
     url: "https://joetech360.ng/january-website",
   },
 };
@@ -37,7 +37,7 @@ const includes = [
     body: "Visitors tap once and land in your WhatsApp, ready to enquire or order. No forms sitting unread.",
   },
   {
-    title: "FREE Christmas / New Year Promo Pack",
+    title: "FREE New Year Promo Pack",
     body: "Included free with this offer: 3 flyers, a WhatsApp status video and captions to announce your new website.",
   },
 ];
@@ -52,7 +52,7 @@ const steps = [
 const faqs = [
   {
     q: "How much is it in total?",
-    a: "₦120,000 for the package: one-page website, Google Business Profile setup, WhatsApp button and the FREE Christmas / New Year Promo Pack. You start with a ₦40,000 deposit and pay the ₦80,000 balance when your website is ready in 7 days.",
+    a: "₦120,000 for the package: one-page website, Google Business Profile setup, WhatsApp button and the FREE New Year Promo Pack. You start with a ₦40,000 deposit and pay the ₦80,000 balance when your website is ready in 7 days.",
   },
   {
     q: "Is domain and hosting included?",
@@ -89,11 +89,11 @@ export default function JanuaryWebsitePage() {
             January Website — ₦120,000
           </h1>
           <p className="text-lg sm:text-xl text-blue-50 max-w-3xl mx-auto mb-4">
-            Don&apos;t give your website to a prompt. Give it to a developer.
+            We don&apos;t only build websites, we build brands digitally.
           </p>
           <p className="text-base sm:text-lg text-blue-100 max-w-3xl mx-auto mb-10">
             One-page professional website + Google Business Profile setup +
-            WhatsApp button, with a FREE Christmas / New Year Promo Pack
+            WhatsApp button, with a FREE New Year Promo Pack
             included. Get found on Google and contacted on WhatsApp this
             January.
           </p>
@@ -135,6 +135,12 @@ export default function JanuaryWebsitePage() {
           Domain and hosting are paid separately at registrar cost, in your
           own name. We tell you the exact amount before any deposit.
         </p>
+      </section>
+
+      {/* Brand */}
+      <section className="max-w-3xl mx-auto px-4 sm:px-6 py-4 text-center">
+        <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-4">We don&apos;t only build websites, we build brands digitally.</h2>
+        <p className="text-gray-700 dark:text-gray-300 leading-relaxed">Your website, Google profile, WhatsApp ordering, flyers and social presence work together as one brand customers can find, trust and contact.</p>
       </section>
 
       {/* Proof */}
