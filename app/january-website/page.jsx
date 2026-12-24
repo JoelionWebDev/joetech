@@ -121,13 +121,6 @@ const includes = [
   },
 ];
 
-const trustPoints = [
-  "Professional architecture",
-  "SEO basics included",
-  "Modern mobile-first design",
-  "Tested before handover",
-];
-
 const steps = [
   {
     title: "Message Joetech",
@@ -416,149 +409,48 @@ export default function JanuaryWebsitePage() {
   return (
     <main className="min-h-screen overflow-hidden bg-slate-50 pb-24 text-slate-900 dark:bg-slate-950 dark:text-white md:pb-0">
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-slate-950 text-white">
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 -z-20"
-          style={{
-            background:
-              "radial-gradient(circle at 15% 10%, rgba(34,211,238,.42), transparent 34%), radial-gradient(circle at 85% 5%, rgba(217,70,239,.38), transparent 32%), radial-gradient(circle at 50% 110%, rgba(37,99,235,.55), transparent 45%), linear-gradient(135deg, #020617 0%, #172554 48%, #312e81 100%)",
-          }}
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 -z-10 opacity-20"
-          style={{
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.16) 1px, transparent 1px)",
-            backgroundSize: "54px 54px",
-            maskImage: "linear-gradient(to bottom, black, transparent 88%)",
-            WebkitMaskImage: "linear-gradient(to bottom, black, transparent 88%)",
-          }}
-        />
-        <div aria-hidden="true" className="absolute -left-24 top-40 -z-10 h-72 w-72 rounded-full bg-cyan-400/25 blur-3xl" />
-        <div aria-hidden="true" className="absolute -right-20 top-20 -z-10 h-80 w-80 rounded-full bg-fuchsia-500/25 blur-3xl" />
-
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 pb-20 pt-16 sm:px-6 lg:grid-cols-[1.08fr_.92fr] lg:px-8 lg:pb-28 lg:pt-24">
+      <section className="bg-slate-950 text-white">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-24">
           <div className="text-center lg:text-left">
-            <div className="mb-7 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-cyan-100 shadow-lg backdrop-blur">
-                <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,.95)]" />
-                LIMITED-TIME JANUARY OFFER · 5 slots only
-              </span>
-              <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-amber-400/15 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-amber-100 backdrop-blur">
-                {icons.spark} FREE New Year Promo Pack
-              </span>
-            </div>
-
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.3em] text-cyan-200">
-              Joetech · joetech360.ng
+            <p className="text-sm font-extrabold uppercase tracking-[0.25em] text-cyan-300">
+              LIMITED-TIME JANUARY OFFER
             </p>
-            <h1 className="text-5xl font-black leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
+            <h1 className="mt-5 text-5xl font-black leading-tight tracking-tight sm:text-6xl">
               JANUARY WEBSITE DEAL!
-              <span className="mt-3 block bg-gradient-to-r from-cyan-300 via-blue-300 to-fuchsia-300 bg-clip-text text-transparent">
+              <span className="mt-3 block text-cyan-300">
                 Get Your Professional Website for Just ₦120,000
               </span>
             </h1>
-            <p className="mt-5 text-lg font-extrabold text-emerald-300 sm:text-xl">
+            <p className="mt-6 text-lg leading-8 text-blue-100">
+              Professional website + Google Business Profile + WhatsApp
+              button. FREE New Year Promo Pack included.
+            </p>
+            <p className="mt-5 text-xl font-extrabold text-emerald-300">
               Price: ₦120,000 you pay — start with a ₦40,000 deposit.
             </p>
-
-            <p className="mx-auto mt-7 max-w-2xl text-xl font-semibold leading-8 text-white sm:text-2xl lg:mx-0">
-              We don&apos;t only build websites, we build brands digitally.
-            </p>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-blue-100 sm:text-lg lg:mx-0">
-              Professional business website + Google Business Profile setup +
-              WhatsApp button, with a FREE New Year Promo Pack included. Get
-              found on Google and contacted on WhatsApp this January.
-            </p>
-
-            <div className="mt-9 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+            <div className="mt-9">
               <WhatsAppButton>Claim a slot on WhatsApp</WhatsAppButton>
-              <a
-                href="#what-you-get"
-                className="inline-flex items-center justify-center rounded-full border border-white/25 bg-white/10 px-7 py-4 font-bold text-white backdrop-blur transition hover:bg-white/20 focus:outline-none focus:ring-4 focus:ring-white/25"
-              >
-                See what you get ↓
-              </a>
             </div>
-
-            <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm font-semibold text-blue-100 lg:justify-start">
-              <span className="inline-flex items-center gap-2 text-emerald-300">
-                {icons.shield} ₦40,000 deposit to start
-              </span>
-              <span>₦80,000 balance when ready</span>
-              <span>Ready in 7 days</span>
-            </div>
+            <p className="mt-5 text-sm font-semibold text-blue-200">
+              5 slots only · Ready in 7 days
+            </p>
           </div>
 
-          {/* Offer card */}
-          <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
-            <div aria-hidden="true" className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-cyan-400/35 via-blue-600/20 to-fuchsia-500/35 blur-2xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/10 p-5 shadow-2xl backdrop-blur-xl sm:p-7">
-              <div className="rounded-[1.55rem] bg-white p-6 text-slate-950 shadow-2xl dark:bg-slate-900 dark:text-white sm:p-8">
-                <div className="flex items-start justify-between gap-5">
-                  <div>
-                    <p className="text-xs font-extrabold uppercase tracking-[0.24em] text-blue-600 dark:text-blue-400">
-                      LIMITED-TIME JANUARY OFFER
-                    </p>
-                    <p className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Price: ₦120,000 you pay</p>
-                    <p className="mt-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
-                      Start with ₦40,000 deposit
-                    </p>
-                  </div>
-                  <span className="rounded-2xl bg-gradient-to-br from-blue-600 to-violet-600 p-3 text-white shadow-lg shadow-blue-600/30">
-                    {icons.website}
-                  </span>
-                </div>
-
-                <div className="mt-7 space-y-3">
-                  {includes.map((item) => (
-                    <div
-                      key={item.title}
-                      className="flex items-center gap-4 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 dark:border-slate-800 dark:bg-slate-800/70"
-                    >
-                      <span className={`flex h-11 w-11 flex-none items-center justify-center rounded-xl ${item.soft}`}>
-                        {item.icon}
-                      </span>
-                      <span className="font-bold leading-6">{item.title}</span>
-                      <span className="ml-auto flex-none text-emerald-500">{icons.check}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-7 grid grid-cols-3 divide-x divide-slate-200 rounded-2xl bg-slate-950 py-4 text-center text-white dark:divide-slate-700 dark:bg-slate-800">
-                  <div className="px-2">
-                    <p className="text-xl font-black sm:text-2xl">5</p>
-                    <p className="mt-1 text-[11px] font-bold uppercase tracking-wider text-slate-300">Slots</p>
-                  </div>
-                  <div className="px-2">
-                    <p className="text-xl font-black sm:text-2xl">7 days</p>
-                    <p className="mt-1 text-[11px] font-bold uppercase tracking-wider text-slate-300">Delivery</p>
-                  </div>
-                  <div className="px-2">
-                    <p className="text-xl font-black sm:text-2xl">₦40k</p>
-                    <p className="mt-1 text-[11px] font-bold uppercase tracking-wider text-slate-300">Deposit</p>
-                  </div>
-                </div>
-
-                <p className="mt-5 text-center text-xs leading-5 text-slate-500 dark:text-slate-400">
-                  Domain and hosting are paid separately at registrar cost, in
-                  your own name. Exact amount confirmed before any deposit.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="relative border-t border-white/10 bg-slate-950/35 backdrop-blur">
-          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-3 px-4 py-5 text-center text-xs font-bold uppercase tracking-[0.14em] text-blue-100 sm:px-6 md:grid-cols-4 lg:px-8">
-            {trustPoints.map((point) => (
-              <span key={point} className="inline-flex items-center justify-center gap-2">
-                <span className="text-emerald-300">{icons.check}</span>
-                {point}
-              </span>
-            ))}
+          <div className="mx-auto w-full max-w-xl">
+            <video
+              className="aspect-square w-full rounded-[2rem] shadow-2xl"
+              src="/videos/january-website-deal.mp4"
+              controls
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label="January Website Deal video — tap to hear the offer"
+            />
+            <p className="mt-3 text-center text-sm text-blue-200">
+              Tap the video to hear the offer.
+            </p>
           </div>
         </div>
       </section>
