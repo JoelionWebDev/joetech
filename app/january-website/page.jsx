@@ -332,7 +332,7 @@ function ZohoLeadForm() {
             id="LEADCF1"
             name="LEADCF1"
             type="text"
-            placeholder="e.g. January Website"
+            defaultValue="January Website"
             className={inputClassName}
           />
         </div>
@@ -351,7 +351,7 @@ function ZohoLeadForm() {
             inputMode="numeric"
             min="0"
             step="any"
-            placeholder="e.g. 120000"
+            defaultValue="120000"
             className={inputClassName}
           />
         </div>
@@ -377,17 +377,10 @@ function ZohoLeadForm() {
         >
           Request my January Website
         </button>
-        <button
-          type="reset"
-          className="inline-flex items-center justify-center rounded-full border border-slate-300 px-6 py-4 font-bold text-slate-700 transition hover:border-slate-400 hover:text-slate-950 focus:outline-none focus:ring-4 focus:ring-slate-500/15 dark:border-slate-700 dark:text-slate-200 dark:hover:text-white"
-        >
-          Clear form
-        </button>
       </div>
 
       <p className="mt-5 text-sm leading-6 text-slate-500 dark:text-slate-400">
-        Fields marked * are required. We will use your details to respond to
-        this enquiry.
+        Fields marked * are required. We reply on WhatsApp to confirm your slot and exact domain/hosting cost before any deposit.
       </p>
       <input type="text" style={{ display: "none" }} name="aG9uZXlwb3Q" defaultValue="" />
       <span
@@ -430,6 +423,7 @@ export default function JanuaryWebsitePage() {
             </p>
             <div className="mt-9">
               <WhatsAppButton>Claim a slot on WhatsApp</WhatsAppButton>
+              <a href="#request" className="ml-3 inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-4 font-bold text-white hover:bg-white/10">Fill the form</a>
             </div>
             <p className="mt-5 text-sm font-semibold text-blue-200">
               5 slots only · Ready in 7 days
@@ -714,7 +708,7 @@ export default function JanuaryWebsitePage() {
             title="Request your January Website"
             body="Tell us about your business and we will follow up on WhatsApp to confirm your slot and the exact domain and hosting cost before any deposit."
           />
-          <ZohoLeadForm />
+          <div id="request" className="scroll-mt-8"><ZohoLeadForm /></div>
         </div>
       </section>
 
