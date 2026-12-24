@@ -7,15 +7,15 @@ export const dynamic = "force-static";
 export const metadata = {
   title: {
     absolute:
-      "January Website ₦120,000 — One-Page Website + Google Profile + WhatsApp | Joetech",
+      "January Website — Price: ₦120,000 you pay — Professional Business Website + Google Profile + WhatsApp | Joetech",
   },
   description:
-    "Lagos business owners: one-page professional website, Google Business Profile setup and WhatsApp button for ₦120,000, with a FREE New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
+    "Lagos business owners: professional business website, Google Business Profile setup and WhatsApp button. Price: ₦120,000 you pay, with a FREE New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
   alternates: { canonical: "https://joetech360.ng/january-website" },
   openGraph: {
-    title: "January Website ₦120,000 — Joetech",
+    title: "January Website — Price: ₦120,000 you pay — Joetech",
     description:
-      "One-page website + Google Business Profile + WhatsApp button. FREE New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
+      "Professional business website + Google Business Profile + WhatsApp button. FREE New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
     url: "https://joetech360.ng/january-website",
   },
 };
@@ -23,7 +23,7 @@ export const metadata = {
 const WHATSAPP_URL =
   "https://wa.me/2348167099131?text=" +
   encodeURIComponent(
-    "Hello Joetech, I want the January Website (₦120,000 promo). My business is:"
+    "Hello Joetech, I want the January Website (price: ₦120,000 I pay). My business is:"
   );
 
 function Icon({ children, className = "h-7 w-7" }) {
@@ -90,7 +90,7 @@ const includes = [
   {
     icon: icons.website,
     eyebrow: "Your online home",
-    title: "One-page professional website",
+    title: "Professional business website",
     body: "A fast, mobile-friendly page that presents your business, services and contact details properly — built by a developer, not left to a prompt.",
     accent: "from-blue-600 to-cyan-500",
     soft: "bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300",
@@ -150,7 +150,7 @@ const steps = [
 const faqs = [
   {
     q: "How much is it in total?",
-    a: "₦120,000 for the package: one-page website, Google Business Profile setup, WhatsApp button and the FREE New Year Promo Pack. You start with a ₦40,000 deposit and pay the ₦80,000 balance when your website is ready in 7 days.",
+    a: "Price: ₦120,000 you pay for the package: professional business website, Google Business Profile setup, WhatsApp button and the FREE New Year Promo Pack. You start with a ₦40,000 deposit and pay the ₦80,000 balance when your website is ready in 7 days.",
   },
   {
     q: "Is domain and hosting included?",
@@ -211,6 +211,189 @@ function SectionHeading({ eyebrow, title, body }) {
   );
 }
 
+function ZohoLeadForm() {
+  const inputClassName =
+    "mt-2 w-full rounded-2xl border border-slate-300 bg-white px-4 py-3.5 text-base text-slate-950 shadow-sm outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:placeholder:text-slate-500";
+  const labelClassName =
+    "block text-sm font-extrabold text-slate-800 dark:text-slate-100";
+
+  return (
+    <form
+      id="webform7756771000000638668"
+      action="https://crm.zoho.com/crm/WebToLeadForm"
+      method="POST"
+      acceptCharset="UTF-8"
+      className="mx-auto max-w-4xl rounded-[2rem] border border-slate-200 bg-white p-6 text-left shadow-2xl shadow-blue-950/10 dark:border-slate-800 dark:bg-slate-900 sm:p-10"
+    >
+      <input
+        type="hidden"
+        name="xnQsjsdp"
+        value="7b7c8a4bb8ea2a6b4d6f3c4e1a9b2d5f7e8c1a3b5d7f9e2c4a6b8d0f1e3c5a7b9"
+      />
+      <input
+        type="hidden"
+        name="xmIwtLD"
+        value="e2aa4c6b8d0f1e3c5a7b9d2f4e6c8a0b1d3f5e7c9a2b4d6f8e0c1a3b5d7f9e2c4a6b8d0f1e3c5a7b9d2f4e6c8a0b"
+      />
+      <input type="hidden" name="actionType" value="TGVhZHM=" />
+      <input type="hidden" name="returnURL" value="null" />
+
+      <div className="grid gap-6 sm:grid-cols-2">
+        <div className="sm:col-span-2">
+          <label htmlFor="zoho-company" className={labelClassName}>
+            Business name <span aria-hidden="true" className="text-rose-600">*</span>
+          </label>
+          <input
+            id="zoho-company"
+            name="Company"
+            type="text"
+            autoComplete="organization"
+            required
+            placeholder="Your business name"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-first-name" className={labelClassName}>
+            First name
+          </label>
+          <input
+            id="zoho-first-name"
+            name="First Name"
+            type="text"
+            autoComplete="given-name"
+            placeholder="First name"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-last-name" className={labelClassName}>
+            Last name <span aria-hidden="true" className="text-rose-600">*</span>
+          </label>
+          <input
+            id="zoho-last-name"
+            name="Last Name"
+            type="text"
+            autoComplete="family-name"
+            required
+            placeholder="Last name"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-mobile" className={labelClassName}>
+            WhatsApp number <span aria-hidden="true" className="text-rose-600">*</span>
+          </label>
+          <input
+            id="zoho-mobile"
+            name="Mobile"
+            type="tel"
+            autoComplete="tel"
+            inputMode="tel"
+            required
+            placeholder="e.g. 0803 000 0000"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-phone" className={labelClassName}>
+            Phone
+          </label>
+          <input
+            id="zoho-phone"
+            name="Phone"
+            type="tel"
+            autoComplete="tel"
+            inputMode="tel"
+            placeholder="Alternative phone number"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-email" className={labelClassName}>
+            Email
+          </label>
+          <input
+            id="zoho-email"
+            name="Email"
+            type="email"
+            autoComplete="email"
+            placeholder="you@business.com"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-service" className={labelClassName}>
+            Service needed
+          </label>
+          <input
+            id="zoho-service"
+            name="Lead Source"
+            type="text"
+            placeholder="e.g. January Website"
+            className={inputClassName}
+          />
+        </div>
+
+        <div>
+          <label htmlFor="zoho-budget" className={labelClassName}>
+            Budget (₦)
+          </label>
+          <input
+            id="zoho-budget"
+            name="Annual Revenue"
+            type="number"
+            inputMode="numeric"
+            min="0"
+            step="any"
+            placeholder="e.g. 120000"
+            className={inputClassName}
+          />
+        </div>
+
+        <div className="sm:col-span-2">
+          <label htmlFor="zoho-message" className={labelClassName}>
+            Message
+          </label>
+          <textarea
+            id="zoho-message"
+            name="Description"
+            rows="5"
+            placeholder="Tell us about your business and what the website should help customers do."
+            className={`${inputClassName} resize-y`}
+          />
+        </div>
+      </div>
+
+      <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+        <button
+          type="submit"
+          className="inline-flex items-center justify-center rounded-full bg-blue-600 px-8 py-4 text-base font-extrabold text-white shadow-xl shadow-blue-600/25 transition hover:-translate-y-0.5 hover:bg-blue-500 focus:outline-none focus:ring-4 focus:ring-blue-500/30"
+        >
+          Request my January Website
+        </button>
+        <button
+          type="reset"
+          className="inline-flex items-center justify-center rounded-full border border-slate-300 px-6 py-4 font-bold text-slate-700 transition hover:border-slate-400 hover:text-slate-950 focus:outline-none focus:ring-4 focus:ring-slate-500/15 dark:border-slate-700 dark:text-slate-200 dark:hover:text-white"
+        >
+          Clear form
+        </button>
+      </div>
+
+      <p className="mt-5 text-sm leading-6 text-slate-500 dark:text-slate-400">
+        Fields marked * are required. We will use your details to respond to
+        this enquiry.
+      </p>
+    </form>
+  );
+}
+
 export default function JanuaryWebsitePage() {
   return (
     <main className="min-h-screen overflow-hidden bg-slate-50 pb-24 text-slate-900 dark:bg-slate-950 dark:text-white md:pb-0">
@@ -256,7 +439,7 @@ export default function JanuaryWebsitePage() {
             <h1 className="text-5xl font-black leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
               January Website
               <span className="mt-3 block bg-gradient-to-r from-cyan-300 via-blue-300 to-fuchsia-300 bg-clip-text text-transparent">
-                ₦120,000
+                Price: ₦120,000 you pay
               </span>
             </h1>
 
@@ -264,7 +447,7 @@ export default function JanuaryWebsitePage() {
               We don&apos;t only build websites, we build brands digitally.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-base leading-8 text-blue-100 sm:text-lg lg:mx-0">
-              One-page professional website + Google Business Profile setup +
+              Professional business website + Google Business Profile setup +
               WhatsApp button, with a FREE New Year Promo Pack included. Get
               found on Google and contacted on WhatsApp this January.
             </p>
@@ -298,7 +481,7 @@ export default function JanuaryWebsitePage() {
                     <p className="text-xs font-extrabold uppercase tracking-[0.24em] text-blue-600 dark:text-blue-400">
                       Complete January package
                     </p>
-                    <p className="mt-3 text-4xl font-black tracking-tight sm:text-5xl">₦120,000</p>
+                    <p className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Price: ₦120,000 you pay</p>
                     <p className="mt-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
                       Start with ₦40,000 deposit
                     </p>
@@ -607,6 +790,21 @@ export default function JanuaryWebsitePage() {
         </div>
       </section>
 
+      {/* Lead form */}
+      <section
+        id="request-website"
+        className="scroll-mt-8 border-y border-slate-200 bg-slate-100 px-4 py-20 dark:border-slate-800 dark:bg-slate-900/60 sm:px-6 lg:px-8 lg:py-28"
+      >
+        <div className="mx-auto max-w-7xl">
+          <SectionHeading
+            eyebrow="Start here"
+            title="Request your January Website"
+            body="Tell us about your business and we will follow up on WhatsApp to confirm your slot and the exact domain and hosting cost before any deposit."
+          />
+          <ZohoLeadForm />
+        </div>
+      </section>
+
       {/* Final CTA */}
       <section className="px-4 pb-20 sm:px-6 lg:px-8 lg:pb-28">
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] px-6 py-16 text-center text-white shadow-2xl sm:px-10 lg:py-24">
@@ -652,7 +850,7 @@ export default function JanuaryWebsitePage() {
       <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/15 bg-slate-950/90 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-18px_45px_rgba(2,6,23,.35)] backdrop-blur-xl md:hidden">
         <div className="mx-auto flex max-w-xl items-center gap-3">
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-black text-white">January Website · ₦120,000</p>
+            <p className="truncate text-sm font-black text-white">January Website · Price: ₦120,000 you pay</p>
             <p className="mt-0.5 truncate text-xs font-semibold text-blue-200">
               ₦40,000 deposit · 5 slots only
             </p>
