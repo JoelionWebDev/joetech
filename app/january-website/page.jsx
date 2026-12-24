@@ -221,7 +221,7 @@ function ZohoLeadForm() {
     <form
       id="webform7756771000000638668"
       action="https://crm.zoho.com/crm/WebToLeadForm"
-      method="POST" id="webform7756771000000638668" name="WebToLeads7756771000000638668" data-wf-submit="checkMandatory7756771000000638668" acceptCharset="UTF-8"
+      method="POST" name="WebToLeads7756771000000638668" data-wf-submit="checkMandatory7756771000000638668" acceptCharset="UTF-8"
       acceptCharset="UTF-8"
       className="mx-auto max-w-4xl rounded-[2rem] border border-slate-200 bg-white p-6 text-left shadow-2xl shadow-blue-950/10 dark:border-slate-800 dark:bg-slate-900 sm:p-10"
     >
@@ -240,11 +240,11 @@ function ZohoLeadForm() {
 
       <div className="grid gap-6 sm:grid-cols-2">
         <div className="sm:col-span-2">
-          <label htmlFor="zoho-company" className={labelClassName}>
+          <label htmlFor="Company" className={labelClassName}>
             Business name <span aria-hidden="true" className="text-rose-600">*</span>
           </label>
           <input
-            id="zoho-company"
+            id="Company"
             name="Company"
             type="text"
             autoComplete="organization"
@@ -284,11 +284,11 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-mobile" className={labelClassName}>
+          <label htmlFor="Mobile" className={labelClassName}>
             WhatsApp number <span aria-hidden="true" className="text-rose-600">*</span>
           </label>
           <input
-            id="zoho-mobile"
+            id="Mobile"
             name="Mobile"
             type="tel"
             autoComplete="tel"
