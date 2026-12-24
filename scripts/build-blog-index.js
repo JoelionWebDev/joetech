@@ -43,6 +43,9 @@ const posts = files
       coverImage: data.coverImage || "",
       featured: Boolean(data.featured),
       noindex: data.noindex === true ? true : data.noindex === false ? false : undefined,
+      // Needed by lib/indexing.js so non-self-canonical posts stay out
+      // of the sitemap even when served from the bundled index.
+      canonicalUrl: typeof data.canonicalUrl === "string" ? data.canonicalUrl : undefined,
     };
   })
   .sort((a, b) => new Date(b.publishDate || b.date) - new Date(a.publishDate || a.date));
