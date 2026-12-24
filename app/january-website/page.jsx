@@ -221,7 +221,7 @@ function ZohoLeadForm() {
     <form
       id="webform7756771000000638668"
       action="https://crm.zoho.com/crm/WebToLeadForm"
-      method="POST"
+      method="POST" id="webform7756771000000638668" name="WebToLeads7756771000000638668" data-wf-submit="checkMandatory7756771000000638668" acceptCharset="UTF-8"
       acceptCharset="UTF-8"
       className="mx-auto max-w-4xl rounded-[2rem] border border-slate-200 bg-white p-6 text-left shadow-2xl shadow-blue-950/10 dark:border-slate-800 dark:bg-slate-900 sm:p-10"
     >
@@ -232,7 +232,7 @@ function ZohoLeadForm() {
       />
       <input
         type="hidden"
-        name="xmIwtLD"
+        name="zc_gad" id="zc_gad" value="" /><input type="hidden" name="xmIwtLD"
         value="fbce5fa86453f8b8331d52ddc7412bd267ca6413e769a766aaac1cbe1df71be72c11d9af323071780613a2e063d008f6"
       />
       <input type="hidden" name="actionType" value="TGVhZHM=" />
@@ -255,11 +255,11 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-first-name" className={labelClassName}>
+          <label htmlFor="First_Name" className={labelClassName}>
             First name
           </label>
           <input
-            id="zoho-first-name"
+            id="First_Name"
             name="First Name"
             type="text"
             autoComplete="given-name"
@@ -269,11 +269,11 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-last-name" className={labelClassName}>
+          <label htmlFor="Last_Name" className={labelClassName}>
             Last name <span aria-hidden="true" className="text-rose-600">*</span>
           </label>
           <input
-            id="zoho-last-name"
+            id="Last_Name"
             name="Last Name"
             type="text"
             autoComplete="family-name"
@@ -300,11 +300,11 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-phone" className={labelClassName}>
+          <label htmlFor="Phone" className={labelClassName}>
             Phone
           </label>
           <input
-            id="zoho-phone"
+            id="Phone"
             name="Phone"
             type="tel"
             autoComplete="tel"
@@ -315,11 +315,11 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-email" className={labelClassName}>
+          <label htmlFor="Email" className={labelClassName}>
             Email
           </label>
           <input
-            id="zoho-email"
+            id="Email"
             name="Email"
             type="email"
             autoComplete="email"
@@ -329,12 +329,12 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-service" className={labelClassName}>
+          <label htmlFor="LEADCF1" className={labelClassName}>
             Service needed
           </label>
           <input
-            id="zoho-service"
-            name="Lead Source"
+            id="LEADCF1"
+            name="LEADCF1"
             type="text"
             placeholder="e.g. January Website"
             className={inputClassName}
@@ -342,13 +342,13 @@ function ZohoLeadForm() {
         </div>
 
         <div>
-          <label htmlFor="zoho-budget" className={labelClassName}>
+          <label htmlFor="LEADCF66" className={labelClassName}>
             Budget (₦)
           </label>
           <input
-            id="zoho-budget"
-            name="Annual Revenue"
-            type="number"
+            id="LEADCF66"
+            name="LEADCF66"
+            type="text" maxLength="16" data-wf-input="restrictNumber7756771000000638668" data-wf-chars="0-9.%-"
             inputMode="numeric"
             min="0"
             step="any"
@@ -358,11 +358,11 @@ function ZohoLeadForm() {
         </div>
 
         <div className="sm:col-span-2">
-          <label htmlFor="zoho-message" className={labelClassName}>
+          <label htmlFor="Description" className={labelClassName}>
             Message
           </label>
           <textarea
-            id="zoho-message"
+            id="Description"
             name="Description"
             rows="5"
             placeholder="Tell us about your business and what the website should help customers do."
@@ -390,7 +390,7 @@ function ZohoLeadForm() {
         Fields marked * are required. We will use your details to respond to
         this enquiry.
       </p>
-    </form>
+    <input type="text" style={{display:"none"}} name="aG9uZXlwb3Q" defaultValue="" /><span id="wfConfig7756771000000638668" className="wfaWebformConfigAnchor" data-wf-config='{"formId":"7756771000000638668","actiononsubmit":2,"msgs":{"validEmail":"Please enter a valid email address.","cannotEmpty":"cannot be empty.","fileUpload":"Please select a file to upload.","cannotNone":"cannot be none."},"mndFields":[{"name":"Company","label":"Business"},{"name":"Last Name","label":"Last Name"},{"name":"Mobile","label":"WhatsApp"}],"isReCaptchaEnabled":false,"isNumberFieldUsed":true,"isCheckboxPresent":false,"isPrivacyTool":false,"isInvFieldUsed":true,"isDateFieldUsed":false,"type":0,"bindCaptchaFocusListener":false,"isCookieConsentFlowEnabled":true,"isCaptcha":false,"isfileUp":false,"isWebformsActionEnabled":true,"htmlFormName":"WebToLeads7756771000000638668","picklistPresent":false,"isZLiveDeskTracking":false}' data-ajax-replace-pending="true"></span><script src="https://crm.zoho.com/crm/javascript/webform-runtime.js"></script><script id="wf_anal" src="https://crm.zohopublic.com/crm/WebFormAnalyticsServeServlet?rid=c9f3f2a0cd9cff134a708cb650979fa4f27016917f27cff14501927a44e21b7223cadcea62eea64fdf9b7e0ae7036d2cgidafc96fd83ccfd0afa02e91950c6df72a0f0ecfd0ce584e2ea3c370f9363bded8gid2c1da8cd584211e7875ef056a0ea6498abf36a4c598b24ad65e8577f7a6f4dbagid9a4a27f59c7029abe9dd66d7f6d9f7fd282e075aff9874d6b8edae1753840cd8&tw=054b17c9e87d3539d927b664cb522e44321c5f69fb1bdc8b10dd992eac7a57dd&version=v2"></script></form>
   );
 }
 
