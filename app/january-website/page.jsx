@@ -7,13 +7,13 @@ export const dynamic = "force-static";
 export const metadata = {
   title: {
     absolute:
-      "January Website — Price: ₦120,000 you pay — Professional Business Website + Google Profile + WhatsApp | Joetech",
+      "LIMITED-TIME JANUARY OFFER — JANUARY WEBSITE DEAL! Get Your Professional Website for Just ₦120,000 — Price: ₦120,000 you pay | Joetech",
   },
   description:
-    "Lagos business owners: professional business website, Google Business Profile setup and WhatsApp button. Price: ₦120,000 you pay, with a FREE New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
+    "LIMITED-TIME JANUARY OFFER — JANUARY WEBSITE DEAL! Get your professional website for just ₦120,000. Price: ₦120,000 you pay, with a FREE New Year Promo Pack. ₦40,000 deposit, 5 slots only. Domain and hosting separate at registrar cost.",
   alternates: { canonical: "https://joetech360.ng/january-website" },
   openGraph: {
-    title: "January Website — Price: ₦120,000 you pay — Joetech",
+    title: "JANUARY WEBSITE DEAL! Get Your Professional Website for Just ₦120,000 — Joetech",
     description:
       "Professional business website + Google Business Profile + WhatsApp button. FREE New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
     url: "https://joetech360.ng/january-website",
@@ -221,7 +221,9 @@ function ZohoLeadForm() {
     <form
       id="webform7756771000000638668"
       action="https://crm.zoho.com/crm/WebToLeadForm"
-      method="POST" name="WebToLeads7756771000000638668" data-wf-submit="checkMandatory7756771000000638668" acceptCharset="UTF-8"
+      method="POST"
+      name="WebToLeads7756771000000638668"
+      data-wf-submit="checkMandatory7756771000000638668"
       acceptCharset="UTF-8"
       className="mx-auto max-w-4xl rounded-[2rem] border border-slate-200 bg-white p-6 text-left shadow-2xl shadow-blue-950/10 dark:border-slate-800 dark:bg-slate-900 sm:p-10"
     >
@@ -230,9 +232,10 @@ function ZohoLeadForm() {
         name="xnQsjsdp"
         value="210f962caffa10c368cfcc52c62b491c3906f11c71efce25f9a45a328c6b21c6"
       />
+      <input type="hidden" name="zc_gad" id="zc_gad" value="" />
       <input
         type="hidden"
-        name="zc_gad" id="zc_gad" value="" /><input type="hidden" name="xmIwtLD"
+        name="xmIwtLD"
         value="fbce5fa86453f8b8331d52ddc7412bd267ca6413e769a766aaac1cbe1df71be72c11d9af323071780613a2e063d008f6"
       />
       <input type="hidden" name="actionType" value="TGVhZHM=" />
@@ -348,7 +351,10 @@ function ZohoLeadForm() {
           <input
             id="LEADCF66"
             name="LEADCF66"
-            type="text" maxLength="16" data-wf-input="restrictNumber7756771000000638668" data-wf-chars="0-9.%-"
+            type="text"
+            maxLength="16"
+            data-wf-input="restrictNumber7756771000000638668"
+            data-wf-chars="0-9.%-"
             inputMode="numeric"
             min="0"
             step="any"
@@ -390,7 +396,19 @@ function ZohoLeadForm() {
         Fields marked * are required. We will use your details to respond to
         this enquiry.
       </p>
-    <input type="text" style={{display:"none"}} name="aG9uZXlwb3Q" defaultValue="" /><span id="wfConfig7756771000000638668" className="wfaWebformConfigAnchor" data-wf-config='{"formId":"7756771000000638668","actiononsubmit":2,"msgs":{"validEmail":"Please enter a valid email address.","cannotEmpty":"cannot be empty.","fileUpload":"Please select a file to upload.","cannotNone":"cannot be none."},"mndFields":[{"name":"Company","label":"Business"},{"name":"Last Name","label":"Last Name"},{"name":"Mobile","label":"WhatsApp"}],"isReCaptchaEnabled":false,"isNumberFieldUsed":true,"isCheckboxPresent":false,"isPrivacyTool":false,"isInvFieldUsed":true,"isDateFieldUsed":false,"type":0,"bindCaptchaFocusListener":false,"isCookieConsentFlowEnabled":true,"isCaptcha":false,"isfileUp":false,"isWebformsActionEnabled":true,"htmlFormName":"WebToLeads7756771000000638668","picklistPresent":false,"isZLiveDeskTracking":false}' data-ajax-replace-pending="true"></span><script src="https://crm.zoho.com/crm/javascript/webform-runtime.js"></script><script id="wf_anal" src="https://crm.zohopublic.com/crm/WebFormAnalyticsServeServlet?rid=c9f3f2a0cd9cff134a708cb650979fa4f27016917f27cff14501927a44e21b7223cadcea62eea64fdf9b7e0ae7036d2cgidafc96fd83ccfd0afa02e91950c6df72a0f0ecfd0ce584e2ea3c370f9363bded8gid2c1da8cd584211e7875ef056a0ea6498abf36a4c598b24ad65e8577f7a6f4dbagid9a4a27f59c7029abe9dd66d7f6d9f7fd282e075aff9874d6b8edae1753840cd8&tw=054b17c9e87d3539d927b664cb522e44321c5f69fb1bdc8b10dd992eac7a57dd&version=v2"></script></form>
+      <input type="text" style={{ display: "none" }} name="aG9uZXlwb3Q" defaultValue="" />
+      <span
+        id="wfConfig7756771000000638668"
+        className="wfaWebformConfigAnchor"
+        data-wf-config='{"formId":"7756771000000638668","actiononsubmit":2,"msgs":{"validEmail":"Please enter a valid email address.","cannotEmpty":"cannot be empty.","fileUpload":"Please select a file to upload.","cannotNone":"cannot be none."},"mndFields":[{"name":"Company","label":"Business"},{"name":"Last Name","label":"Last Name"},{"name":"Mobile","label":"WhatsApp"}],"isReCaptchaEnabled":false,"isNumberFieldUsed":true,"isCheckboxPresent":false,"isPrivacyTool":false,"isInvFieldUsed":true,"isDateFieldUsed":false,"type":0,"bindCaptchaFocusListener":false,"isCookieConsentFlowEnabled":true,"isCaptcha":false,"isfileUp":false,"isWebformsActionEnabled":true,"htmlFormName":"WebToLeads7756771000000638668","picklistPresent":false,"isZLiveDeskTracking":false}'
+        data-ajax-replace-pending="true"
+      ></span>
+      <script src="https://crm.zoho.com/crm/javascript/webform-runtime.js"></script>
+      <script
+        id="wf_anal"
+        src="https://crm.zohopublic.com/crm/WebFormAnalyticsServeServlet?rid=c9f3f2a0cd9cff134a708cb650979fa4f27016917f27cff14501927a44e21b7223cadcea62eea64fdf9b7e0ae7036d2cgidafc96fd83ccfd0afa02e91950c6df72a0f0ecfd0ce584e2ea3c370f9363bded8gid2c1da8cd584211e7875ef056a0ea6498abf36a4c598b24ad65e8577f7a6f4dbagid9a4a27f59c7029abe9dd66d7f6d9f7fd282e075aff9874d6b8edae1753840cd8&tw=054b17c9e87d3539d927b664cb522e44321c5f69fb1bdc8b10dd992eac7a57dd&version=v2"
+      ></script>
+    </form>
   );
 }
 
@@ -426,7 +444,7 @@ export default function JanuaryWebsitePage() {
             <div className="mb-7 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-cyan-100 shadow-lg backdrop-blur">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,.95)]" />
-                January offer · 5 slots only
+                LIMITED-TIME JANUARY OFFER · 5 slots only
               </span>
               <span className="inline-flex items-center gap-2 rounded-full border border-amber-300/30 bg-amber-400/15 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-amber-100 backdrop-blur">
                 {icons.spark} FREE New Year Promo Pack
@@ -437,11 +455,14 @@ export default function JanuaryWebsitePage() {
               Joetech · joetech360.ng
             </p>
             <h1 className="text-5xl font-black leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
-              January Website
+              JANUARY WEBSITE DEAL!
               <span className="mt-3 block bg-gradient-to-r from-cyan-300 via-blue-300 to-fuchsia-300 bg-clip-text text-transparent">
-                Price: ₦120,000 you pay
+                Get Your Professional Website for Just ₦120,000
               </span>
             </h1>
+            <p className="mt-5 text-lg font-extrabold text-emerald-300 sm:text-xl">
+              Price: ₦120,000 you pay — start with a ₦40,000 deposit.
+            </p>
 
             <p className="mx-auto mt-7 max-w-2xl text-xl font-semibold leading-8 text-white sm:text-2xl lg:mx-0">
               We don&apos;t only build websites, we build brands digitally.
@@ -479,7 +500,7 @@ export default function JanuaryWebsitePage() {
                 <div className="flex items-start justify-between gap-5">
                   <div>
                     <p className="text-xs font-extrabold uppercase tracking-[0.24em] text-blue-600 dark:text-blue-400">
-                      Complete January package
+                      LIMITED-TIME JANUARY OFFER
                     </p>
                     <p className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Price: ₦120,000 you pay</p>
                     <p className="mt-2 text-sm font-semibold text-slate-500 dark:text-slate-400">
@@ -850,7 +871,7 @@ export default function JanuaryWebsitePage() {
       <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/15 bg-slate-950/90 px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-18px_45px_rgba(2,6,23,.35)] backdrop-blur-xl md:hidden">
         <div className="mx-auto flex max-w-xl items-center gap-3">
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-black text-white">January Website · Price: ₦120,000 you pay</p>
+            <p className="truncate text-sm font-black text-white">January Website Deal · Price: ₦120,000 you pay</p>
             <p className="mt-0.5 truncate text-xs font-semibold text-blue-200">
               ₦40,000 deposit · 5 slots only
             </p>
