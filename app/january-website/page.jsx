@@ -17,6 +17,14 @@ export const metadata = {
     description:
       "Professional business website + Google Business Profile + WhatsApp button. FREE New Year Promo Pack included. ₦40,000 deposit, 5 slots only.",
     url: "https://joetech360.ng/january-website",
+    images: [
+      {
+        url: "https://joetech360.ng/images/january-website-deal.webp",
+        width: 1600,
+        height: 1600,
+        alt: "January Website Deal — professional website for just ₦120,000, price you pay",
+      },
+    ],
   },
 };
 
@@ -431,20 +439,16 @@ export default function JanuaryWebsitePage() {
           </div>
 
           <div className="mx-auto w-full max-w-xl">
-            <video
-              className="aspect-square w-full rounded-[2rem] shadow-2xl"
-              src="/videos/january-website-deal.mp4"
-              controls
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              aria-label="January Website Deal video — tap to hear the offer"
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="aspect-square w-full rounded-[2rem] object-cover shadow-2xl"
+              src="/images/january-website-deal.webp"
+              alt="January Website Deal — get your professional website for just ₦120,000. Price you pay: ₦120,000, start with a ₦40,000 deposit. Joetech, joetech360.ng"
+              width="1600"
+              height="1600"
+              loading="eager"
+              fetchPriority="high"
             />
-            <p className="mt-3 text-center text-sm text-blue-200">
-              Tap the video to hear the offer.
-            </p>
           </div>
         </div>
       </section>
