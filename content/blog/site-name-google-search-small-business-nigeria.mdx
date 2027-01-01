@@ -1,0 +1,83 @@
+---
+title: "Google Shows a Name Above Your Title. Is It Yours?"
+slug: site-name-google-search-small-business-nigeria
+excerpt: "Above every Google result sits a small line: a tiny icon, a name, and your web address. That name is your site name. If Google is showing your raw domain, a template's name, or a name you stopped using, you can state your preference — here is how."
+publishDate: "2027-01-01"
+updatedDate: "2027-01-01"
+author: "Igono Joel"
+category: "Digital Marketing"
+tags: ["site name Google Search", "website branding", "Google Search appearance", "small business website"]
+readingTime: "6 min read"
+coverImage: "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&q=80"
+metaTitle: "Site Name in Google Search: Is Google Showing Your Business Name? | Joetech"
+metaDescription: "Google shows a site name above every result title. Learn how Google chooses it, how to state your preferred business name, and what to do if it shows your domain instead."
+canonicalUrl: "https://joetech360.ng/blog/site-name-google-search-small-business-nigeria"
+keywords: "site name Google Search, business name in Google results, WebSite structured data, small business website branding, og site_name"
+featured: false
+---
+
+Search for your business on Google and look at the very top of your result, before the big clickable headline. There is a small line: a tiny icon, then a name, then your web address underneath.
+
+That name is your **site name**. It is not your page title — your [page title](/blog/page-title-tags-small-business-website-nigeria) describes one page, while the site name describes your whole website, and it appears above every result from your site. It sits next to your [favicon](/blog/favicon-small-business-website-nigeria), so together they are the first piece of branding a customer sees, before they read a single word you wrote.
+
+Now check what yours actually says. For many small businesses it is not the business name at all. It is the raw domain, like `kamsiinteriors.com.ng`. Or a longer legal name nobody uses. Or — the painful one — a name from an old template, an old partner, or a version of the business that no longer exists.
+
+## Google chooses it, but you get a say
+
+Google is plain about how this works in its [site names guidance](https://developers.google.com/search/docs/appearance/site-names): the name is generated automatically from your home page and from references to your site elsewhere on the web, and nobody at Google will change it by hand for you.
+
+But you are not helpless. You can state your preference, and Google says one signal matters most: a small piece of code on your home page called `WebSite` structured data. Google's system also considers your `og:site_name` (the same family of tags behind your [link preview card](/blog/link-preview-open-graph-small-business-website-nigeria)), your home page title, your headings and other text on the home page — but the structured data is where you declare, in so many words, "this is our name."
+
+To be clear about what this does not do: a correct site name is not a ranking trick. It will not lift you above a competitor on its own. What it does is recognition. A customer who saw your signboard, your Instagram handle or a friend's recommendation should see that same name above your result and know, without thinking, that this is you.
+
+## What a good site name looks like
+
+Google's choosing guidelines translate into simple common sense:
+
+- **Your real, recognised name.** Unique, accurate, and the name customers actually know you by — not a slogan and not a keyword phrase. Google says a generic name like "Best Dentists In Iowa" is unlikely to be selected unless it is an extremely well-recognised brand. The Nigerian version of that mistake is trying to make Google show "Best Interior Designer in Port Harcourt" as your name. That is a description, not a name, and Google will usually refuse it.
+- **Short.** There is no length limit, but long names can be cut off on some devices. "Kamsi Interiors" beats "Kamsi Interiors and General Contracting Limited" in a line that small.
+- **The same everywhere.** Whatever name you declare in the code should match how your home page title, headings and text refer to you. If the code says one name, the home page heading says another, and your social profiles say a third, you are asking an automated system to guess — and it may guess your domain instead.
+
+Take an illustration (not a client story): an interior studio in Port Harcourt trades as "Kamsi Interiors", but its website was built from a template whose home page heading still says "Interior Design Studio", its title says "Home", and there is no structured data at all. Google has nothing consistent to work with, so it falls back to showing the domain. The fix is not to argue with Google. The fix is to make the home page say "Kamsi Interiors" clearly and consistently, and to declare it in the code.
+
+## The code your developer adds
+
+This is a small job, and it goes on the home page only — not on every page. In its simplest form it looks like this:
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Kamsi Interiors",
+  "alternateName": "Kamsi",
+  "url": "https://kamsiinteriors.com.ng/"
+}
+```
+
+Three things to notice:
+
+- **`name`** is your preferred site name, and **`url`** is the canonical address of your home page. Those two are required.
+- **`alternateName`** is optional and genuinely useful: a shorter name, an acronym, or the name customers commonly shorten you to. If Google's system is not confident enough to use your preferred name, Google says it strongly considers the alternative — so give it a good second choice rather than leaving the fallback to chance. You can list more than one, in order of preference.
+- **One block, not two.** If your site already has `WebSite` structured data (many templates and SEO plugins add it), the name goes inside that existing block. Two competing blocks saying different things help nobody.
+
+Two technical points are worth knowing before you blame the code. First, Google supports one site name per domain or subdomain — a section of your site, like `yoursite.com.ng/shop`, cannot have its own separate site name. Second, your home page must be reachable by Google: if it is blocked by a login, a `noindex` tag or a robots file, Google may not be able to generate a site name at all. And if your site answers at both the `www` and non-`www` address, or at both `http` and `https`, the same structured data should be present on all versions, not only the main one.
+
+## If Google still shows the wrong name
+
+Work through it in this order:
+
+1. **Check the declaration.** Is the preferred name actually in the `WebSite` structured data on the home page, with no syntax errors? A schema testing tool will tell you; Google notes that site names are not supported in its Rich Results Test, so do not panic if that tool shows nothing about your name.
+2. **Check the rest of the home page.** Does the title, the main heading and the visible text use the same name? Inconsistency is the most common reason a preference is passed over.
+3. **Check you are not naming a subdirectory.** A name can only be set for a domain or subdomain, never for a folder inside it.
+4. **Add an `alternateName`** if you have not — including, as a last resort in the list, your domain in all lowercase, which Google says its system will strongly consider if the preferred name is not selected.
+5. **Then wait.** After a change, Google has to recrawl and reprocess your home page, and Google says that can take anywhere from several days to several weeks. You can request a recrawl through the URL Inspection tool in Search Console, but you cannot hurry the processing itself. Checking every morning and changing the name again only restarts the clock.
+
+## A one-minute check for today
+
+1. Search your business name on Google, on your phone.
+2. Read the small line above your headline. Is that the name your customers know?
+3. Search for a service you offer, find your result among competitors, and look again — that is the line a stranger judges you by.
+
+If the name is your domain, a template's leftovers, or a name you retired, it is fixable: decide the one short name you trade under, use it consistently on your home page, declare it in `WebSite` structured data with a sensible alternative, and give Google time to catch up. It is the same pattern as the title, the description, the page address, the share card and the tiny icon — small, inexpensive details where a customer decides in a second whether your business looks real.
+
+If you are not sure what Google is showing for you, see our [services](/services), run your site through our free [website audit tool](/tools/website-audit), or send us your business name and we will tell you plainly what your customers are seeing.
