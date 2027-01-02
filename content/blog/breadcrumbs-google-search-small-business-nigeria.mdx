@@ -1,0 +1,87 @@
+---
+title: "Home, Services, Then What? The Little Trail Under Your Google Result"
+slug: breadcrumbs-google-search-small-business-nigeria
+excerpt: "Under your business name in Google there is often a small trail — Home, then a section, then the page. That trail is a breadcrumb, and it tells a customer where a page sits inside your website before they click. Here is what makes a good one, and what makes a confusing one."
+publishDate: "2027-01-02"
+updatedDate: "2027-01-02"
+author: "Igono Joel"
+category: "Digital Marketing"
+tags: ["breadcrumbs Google Search", "BreadcrumbList", "website navigation", "small business website"]
+readingTime: "6 min read"
+coverImage: "https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1200&q=80"
+metaTitle: "Breadcrumbs in Google Search: What That Little Trail Means | Joetech"
+metaDescription: "Breadcrumbs show where a page sits inside your website, in Google and on the page itself. Learn what a clear breadcrumb trail looks like, the code behind it, and the mistakes that confuse customers."
+canonicalUrl: "https://joetech360.ng/blog/breadcrumbs-google-search-small-business-nigeria"
+keywords: "breadcrumbs Google Search, BreadcrumbList structured data, website breadcrumb navigation, small business website SEO, site hierarchy"
+featured: false
+---
+
+Look closely at a Google result and you will see more than a headline. Above the headline sits your [site name](/blog/site-name-google-search-small-business-nigeria). Under it, on many results, there is a small trail of words separated by little arrows:
+
+`yourbusiness.com.ng › Services › Website Design`
+
+That trail is called a **breadcrumb**, after the fairy tale where a path home is marked crumb by crumb. It answers a question a customer asks without knowing they are asking it: *where does this page live inside this business?*
+
+A result that reads `Services › Website Design` feels organised. A result that reads `page-2 › final-final › copy-of-services` — or one that shows a long, unreadable address instead of a trail at all — feels like a business that has not tidied its own house. Neither one decides whether you rank. Both shape whether a stranger trusts the click.
+
+## What Google actually uses breadcrumbs for
+
+Google's [breadcrumb guidance](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb) describes the trail plainly: it indicates a page's position in the site hierarchy, and it may help people understand and explore a site, moving up one level at a time from the last breadcrumb.
+
+Two honest limits are worth knowing before anyone sells you breadcrumbs as a ranking trick. First, Google does not guarantee that structured data will show in results — adding the code makes a page eligible, it does not promise the trail will appear. Second, the trail is about clarity, not position: it categorises your page in context, so a customer arriving from a search understands what kind of page they are about to open.
+
+The same trail should also exist visibly on the page itself, near the top. A customer who lands deep inside your site from Google, Instagram or WhatsApp should be able to see where they are and step back one level — from a specific service to all services, from one product to its category — without hunting for the menu. That is the on-page job; the Google result is the same idea shown earlier.
+
+## What a clear trail looks like
+
+A good breadcrumb is boring in the best way:
+
+- **It follows the path a customer would naturally take**, not the way your files happen to be stored. Google specifically recommends breadcrumbs that represent a typical user path to a page, instead of simply mirroring the URL structure. If customers reach a page through Services, the trail should say Services — even if the page address is flat.
+- **Each step is a real page.** Every word in the trail except the last should lead somewhere useful when clicked. A trail step that opens an empty category page or a dead end is worse than no trail.
+- **The words are the words customers use.** "Website Design" beats "Web Solutions Unit". This is the same discipline as [readable page addresses](/blog/readable-urls-small-business-website-nigeria): a person should understand the step before clicking it.
+- **It is short.** Two to four steps is plenty for most small business sites. A trail with seven steps usually means the site structure itself needs simplifying, not that the breadcrumb needs to be longer.
+
+Take an illustration (not a client story): a Lagos catering company has a page for small chops. Its address is `cateringexample.com.ng/services/small-chops`. A clear trail reads `Home › Services › Small Chops`, and clicking Services shows everything the company offers. Now imagine the same page built from a template where the trail reads `Home › Uncategorized › Small Chops (Copy)`. The food is identical. The second version still makes a careful customer pause — and pausing is where enquiries are lost.
+
+## The code behind the trail
+
+Your developer declares the trail with a small block of structured data called `BreadcrumbList`. In its simplest form, for the catering illustration above, it looks like this:
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Services", "item": "https://cateringexample.com.ng/services" },
+    { "@type": "ListItem", "position": 2, "name": "Small Chops" }
+  ]
+}
+```
+
+A few things to notice, all from Google's guidance:
+
+- **At least two steps are required** for a page to be eligible to show breadcrumbs. A single lonely step is not a trail.
+- **You do not have to include the home page or the page itself.** Google says neither the top-level domain nor the page itself is required — which is why the example above can start at Services. Many sites include Home anyway for the visible on-page trail; that is a design choice, not a requirement.
+- **The last step does not need a link.** If the final item has no `item` address, Google uses the address of the page itself.
+- **Order is declared, not guessed.** Each step carries a `position` number, starting at 1. If the numbers are wrong, the trail reads backwards — a small error that makes a tidy business look careless.
+
+If a page can honestly be reached two ways — a product that sits under both "Shoes" and "New Arrivals", for example — Google allows more than one breadcrumb trail for the same page. For most small business sites, one honest trail is enough; do not invent extra paths just because the code allows them.
+
+## Mistakes we see on small business websites
+
+- **Template leftovers.** Trails that say "Uncategorized", "Sample Page" or the name of a demo category. This is the breadcrumb version of a page still titled "Home".
+- **Trails that mirror messy addresses.** If the breadcrumb simply repeats a long, coded URL, it helps nobody. The trail exists precisely so customers do not have to read the address.
+- **Steps that lead nowhere.** A category step that opens an empty page tells the customer the business is not finished. Either build the category page properly or shorten the trail.
+- **No visible trail on the page.** The code exists for Google, but a customer who lands on the page has no way to step back. The two should match: what Google shows and what the page shows should tell the same story.
+- **A structure nobody planned.** Breadcrumbs expose your site structure. If you cannot write a sensible trail for a page, that is usually a sign the page does not have a clear home yet — fix the structure first, and the trail follows. This connects directly to [internal linking](/blog/internal-linking-small-business-website-nigeria): breadcrumbs are simply the most visible links between a page and its parent.
+
+## Checking your own trail
+
+1. Search Google for one of your service or product pages — not your home page, a deeper page.
+2. Read the small trail in the result. Does it name real sections of your business, in the order a customer would walk through them?
+3. Click through to the page. Is the same trail visible near the top, and does each step open a real, useful page?
+4. Ask your developer to run the page through Google's Rich Results Test, which validates breadcrumb code and flags errors. Then allow time: Google notes it can take several days after publishing for a page to be found and crawled again, so a correct trail may not appear in results immediately.
+
+If your trail is missing, messy or full of template words, it is a small, fixable job — and it sits in the same family as your title, your description, your page address and your site name: inexpensive details where a customer decides, in a second, whether your business looks organised enough to trust with money.
+
+Not sure what your trail says? See our [services](/services), run your site through our free [website audit tool](/tools/website-audit), or send us one of your page links and we will tell you plainly what a customer sees.
